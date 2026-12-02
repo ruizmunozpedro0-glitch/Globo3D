@@ -1,0 +1,246 @@
+/* ==============================================================
+   REDISEÑO VISUAL · GLOBO3D
+   Solo presentación: no cambia datos, fórmulas, fuentes ni eventos.
+   Se carga DESPUÉS de styles.css para conservar la lógica previa.
+   ============================================================== */
+:root {
+    --ui-fondo: #0b1025;
+    --ui-superficie: #171c3b;
+    --ui-borde: #41406b;
+    --ui-violeta: #a78bfa;
+    --ui-radio: 14px;
+    --ui-espacio: 10px;
+}
+html { scroll-behavior: auto; }
+body { background: var(--ui-fondo); }
+button, select, input { font: inherit; }
+button:focus-visible, select:focus-visible, input:focus-visible {
+    outline: 2px solid var(--ui-violeta);
+    outline-offset: 2px;
+}
+
+/* 1. Encabezado de una sola franja compacta. */
+body > header {
+    padding: 10px clamp(12px, 1.4vw, 22px);
+    min-height: 76px;
+    gap: 14px;
+    border-bottom: 1px solid var(--ui-borde);
+}
+body > header h1 { font-size: clamp(19px, 1.65vw, 25px); line-height: 1.17; margin: 3px 0; }
+body > header p { font-size: 12px; }
+body > header small { font-size: 11px; }
+body > header .controles-camara { display: flex; flex-wrap: wrap; gap: 7px; justify-content: flex-end; }
+body > header .controles-camara button { padding: 10px 14px; min-height: 39px; }
+
+/* 2. Barra global sin superposiciones con el globo. */
+.filtros-franja {
+    padding: 8px clamp(12px, 1.4vw, 22px) 10px;
+    background: var(--ui-superficie);
+    border-top: 0;
+}
+.filtros-franja .filtros-cabecera { margin-bottom: 6px; }
+.filtros-franja .filtros-cabecera h2 { font-size: 12px; }
+.filtros-franja .filtros-campos { grid-template-columns: 1.2fr 1fr 1.22fr 1.1fr .7fr .7fr .9fr; gap: 7px 9px; }
+.filtros-franja .filtro-campo label { font-size: 11px; margin: 0 0 5px; }
+.filtros-franja .filtro-campo select,
+.filtros-franja .filtro-campo input[type="number"],
+.filtros-franja .filtro-restablecer button { height: 37px; min-height: 37px; border-radius: 9px; }
+.filtros-franja .filtro-campo select { text-overflow: ellipsis; }
+.filtros-franja .filtro-restablecer { align-self: end; }
+.filtros-franja #aviso-filtros { line-height: 1.25; }
+
+/* 3. Dos paneles con el mismo lenguaje de tarjetas. No alteramos #map. */
+main#distribucion-principal,
+main#distribucion-principal.con-panel {
+    padding: var(--ui-espacio);
+    column-gap: var(--ui-espacio);
+    background: var(--ui-fondo);
+    min-height: 0;
+}
+main#distribucion-principal.con-panel {
+    grid-template-columns: minmax(0,45fr) minmax(0,55fr);
+}
+main#distribucion-principal .mapa-area {
+    background: #10142c;
+    border: 1px solid var(--ui-borde);
+    border-radius: var(--ui-radio);
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+}
+main#distribucion-principal .mapa-area #map {
+    min-width: 0;
+    min-height: 0;
+    flex: 1 1 0;
+    height: 0;
+}
+.leyenda-mapa {
+    border-top: 1px solid var(--ui-borde);
+    padding: 10px 13px;
+    background: var(--ui-superficie);
+    max-height: min(25vh, 190px);
+    overflow-y: auto;
+}
+.leyenda-mapa #rangos-leyenda { gap: 6px 12px; }
+.leyenda-mapa .nota-leyenda { margin-top: 7px; font-size: 10px; }
+
+main#distribucion-principal #panel-lateral {
+    background: var(--ui-superficie);
+    border: 1px solid var(--ui-borde);
+    border-radius: var(--ui-radio);
+    padding: 15px clamp(13px, 1.3vw, 22px) !important;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    min-height: 0;
+}
+main#distribucion-principal:not(.con-panel) #panel-lateral { border-color: transparent; padding: 0 !important; }
+#panel-lateral h2 { line-height: 1.2; }
+#panel-lateral #panel h2 { font-size: clamp(19px, 1.5vw, 24px); }
+#panel-lateral .dato { padding: 9px 0; }
+#panel-lateral .dato b { max-width: 46%; }
+#panel-lateral .dato span { font-size: 14px; text-align: right; }
+
+/* 4. Pestañas territoriales y filtros V3 alineados. */
+#navegacion-territorial { padding-bottom: 10px; margin-bottom: 10px; }
+#navegacion-territorial h2 { font-size: 16px; margin-bottom: 5px; }
+#navegacion-territorial .etiqueta-nivel { font-size: 11px; margin: 0 0 5px; }
+#navegacion-territorial .botones-territorio { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+#navegacion-territorial .botones-territorio button { min-width: 0; padding: 9px 8px; }
+#navegacion-territorial #seleccionar-division { margin-top: 5px; }
+#navegacion-territorial .opcion-altura { font-size: 12px; margin: 9px 0; }
+#navegacion-territorial .escala-estatal {
+    margin-top: 9px;
+    border: 1px solid var(--ui-borde);
+    border-radius: 11px;
+    padding: 11px 12px;
+    background: #202747;
+}
+#navegacion-territorial .mx3-controles {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+    grid-template-rows: auto auto auto;
+    align-items: end;
+    gap: 5px 10px;
+    margin: 0;
+}
+#navegacion-territorial .mx3-controles label { font-size: 11px; margin: 0; }
+#navegacion-territorial .mx3-controles select { padding: 8px 9px; min-height: 38px; }
+#navegacion-territorial .mx3-controles .mx3-estado { margin: 2px 0; font-size: 11px; }
+#navegacion-territorial #rangos-estatales { gap: 5px 10px; }
+#navegacion-territorial #periodo-estatal { font-size: 11px; margin: 6px 0; }
+
+/* 5. Indicadores y gráficas en tarjetas, con todos sus elementos originales. */
+#panel-lateral .mx3-tarjetas,
+#panel-lateral .impactos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(135px,100%),1fr));
+    gap: 9px;
+}
+#panel-lateral .mx3-tarjeta,
+#panel-lateral .impacto-tarjeta {
+    border: 1px solid #515781;
+    background: #252b4e;
+    border-radius: 11px;
+    min-width: 0;
+    padding: 11px 12px;
+}
+#panel-lateral .mx3-tarjeta span,
+#panel-lateral .impacto-etiqueta { font-size: 11px; line-height: 1.35; }
+#panel-lateral .mx3-tarjeta strong,
+#panel-lateral .impacto-numero { font-size: clamp(16px, 1.35vw, 21px); line-height: 1.2; }
+#panel-lateral .analisis-preview { margin: 10px 0 0; padding: 0; border: 0; }
+#panel-lateral .seccion-grafica {
+    min-width: 0;
+    border: 1px solid var(--ui-borde);
+    border-radius: 11px;
+    background: #1b2241;
+    padding: 12px;
+    margin: 0;
+}
+#panel-lateral .seccion-grafica h3 { font-size: 15px; margin: 0 0 10px; line-height: 1.25; }
+#panel-lateral .contenedor-grafica { width: 100%; min-width: 0; }
+#panel-lateral .grafica-svg, #panel-lateral .contenedor-grafica .grafica-svg {
+    width: 100%; height: auto; min-height: 0;
+    max-height: 285px; aspect-ratio: 720 / 305;
+}
+#panel-lateral .barra-tipo { margin: 7px 0; }
+#panel-lateral .barra-cabecera { font-size: 11px; gap: 7px; }
+#panel-lateral .barra-pista { height: 10px; }
+#panel-lateral .info-punto { min-height: 26px; line-height: 1.35; }
+#panel-lateral .mx3-sub, #panel-lateral .nota-panel { font-size: 11px; line-height: 1.45; }
+
+/* Contenido V3: el encabezado y los indicadores ocupan todo el ancho;
+   los gráficos van en columnas cuando el panel realmente tiene espacio. */
+#analisis-pais { min-width: 0; }
+@media (min-width: 1420px) {
+    main#distribucion-principal.con-panel #analisis-pais {
+        display: grid;
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        align-items: start;
+        gap: 10px;
+    }
+    #analisis-pais > .impactos-seccion,
+    #analisis-pais > .mx3-tarjetas,
+    #analisis-pais > .mx3-sub,
+    #analisis-pais > .nota-panel,
+    #analisis-pais > .analisis-cabecera,
+    #analisis-pais > .seccion-grafica:first-child,
+    #analisis-pais > button,
+    #analisis-pais > .sin-grafica { grid-column: 1 / -1; }
+    #panel-lateral #analisis-pais > .seccion-grafica { margin: 0; }
+    #panel-lateral #analisis-pais .seccion-grafica .grafica-svg { max-height: 250px; }
+}
+/* En anchos reducidos, no comprimimos la lectura de etiquetas. */
+@media (max-width: 1419px) {
+    #panel-lateral #analisis-pais { display: block; }
+    #panel-lateral #analisis-pais > * { margin-bottom: 10px; }
+}
+
+/* 6. Pantallas intermedias y móviles. */
+@media (max-width: 1190px) {
+    .filtros-franja .filtros-campos { grid-template-columns: repeat(4,minmax(0,1fr)); }
+    main#distribucion-principal.con-panel { grid-template-columns: minmax(0,43fr) minmax(0,57fr); }
+    #navegacion-territorial .mx3-controles { grid-template-columns: 1fr; }
+    #panel-lateral .mx3-tarjetas, #panel-lateral .impactos-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 900px) and (min-width: 761px) {
+    .filtros-franja .filtros-campos { grid-template-columns: repeat(3,minmax(0,1fr)); }
+    main#distribucion-principal.con-panel { grid-template-columns: minmax(0,40fr) minmax(0,60fr); }
+}
+@media (max-width: 760px) {
+    body { height: auto; min-height: 100dvh; overflow-y: auto; }
+    body > header { align-items: stretch; padding: 11px 13px; }
+    body > header .controles-camara { justify-content: flex-start; }
+    .filtros-franja .filtros-campos { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    main#distribucion-principal, main#distribucion-principal.con-panel {
+        padding: 8px; display: flex; flex-direction: column; height: auto;
+        min-height: 0; overflow: visible; gap: 9px;
+    }
+    main#distribucion-principal .mapa-area { width: 100%; height: auto; min-height: 0; overflow: hidden; }
+    main#distribucion-principal .mapa-area #map {
+        flex: none; height: min(52vh,510px); min-height: 295px;
+    }
+    main#distribucion-principal #panel-lateral {
+        max-height: none; height: auto; width: 100%; overflow: visible;
+        padding: 13px !important;
+    }
+    main#distribucion-principal:not(.con-panel) #panel-lateral { height: 0; padding: 0 !important; }
+    .leyenda-mapa { max-height: none; }
+}
+@media (max-width: 480px) {
+    .filtros-franja .filtros-campos { grid-template-columns: 1fr; }
+    #panel-lateral .mx3-tarjetas, #panel-lateral .impactos-grid { grid-template-columns: 1fr 1fr; }
+    #navegacion-territorial .botones-territorio { gap: 5px; }
+    #navegacion-territorial .botones-territorio button { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    main#distribucion-principal, #panel-lateral, .filtros-franja #leyenda { transition: none !important; }
+}
+/* Mantener cada etiqueta encima de su campo, sin alterar sus IDs. */
+@media (min-width: 1191px) {
+    #navegacion-territorial #mx3-controles label[for="mx3-fuente"] { grid-column: 1; grid-row: 1; }
+    #navegacion-territorial #mx3-controles #mx3-fuente { grid-column: 1; grid-row: 2; }
+    #navegacion-territorial #mx3-controles label[for="mx3-tipo"] { grid-column: 2; grid-row: 1; }
+    #navegacion-territorial #mx3-controles #mx3-tipo { grid-column: 2; grid-row: 2; }
+    #navegacion-territorial #mx3-controles #mx3-estado { grid-column: 1 / -1; grid-row: 3; }
+}
