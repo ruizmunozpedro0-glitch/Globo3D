@@ -1,0 +1,317 @@
+[
+  {
+    "causa":"0",
+    "registros_incendios":5,
+    "hectareas_reportadas":4136.4,
+    "registros_con_superficie":5,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Actividades Forestales",
+    "registros_incendios":4,
+    "hectareas_reportadas":28.0,
+    "registros_con_superficie":4,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Actividades Ilícitas",
+    "registros_incendios":3,
+    "hectareas_reportadas":1.99,
+    "registros_con_superficie":3,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Actividades agropecuarias",
+    "registros_incendios":16281,
+    "hectareas_reportadas":563497.63,
+    "registros_con_superficie":16281,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Actividades agrícolas",
+    "registros_incendios":12382,
+    "hectareas_reportadas":1205217.1499999999,
+    "registros_con_superficie":12382,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Actividades ilícitas",
+    "registros_incendios":5986,
+    "hectareas_reportadas":255107.49,
+    "registros_con_superficie":5986,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Actividades pecuarias",
+    "registros_incendios":5158,
+    "hectareas_reportadas":325537.49,
+    "registros_con_superficie":5158,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Aprovechamientos",
+    "registros_incendios":2,
+    "hectareas_reportadas":2.85,
+    "registros_con_superficie":2,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Cazadores",
+    "registros_incendios":2604,
+    "hectareas_reportadas":423709.5,
+    "registros_con_superficie":2604,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Cultivos ilícitos",
+    "registros_incendios":313,
+    "hectareas_reportadas":30057.51,
+    "registros_con_superficie":313,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Descargas eléctricas",
+    "registros_incendios":11,
+    "hectareas_reportadas":6534.0,
+    "registros_con_superficie":11,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Desconocidas",
+    "registros_incendios":11653,
+    "hectareas_reportadas":2865444.6799999997,
+    "registros_con_superficie":11653,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Excursionista",
+    "registros_incendios":1,
+    "hectareas_reportadas":2.0,
+    "registros_con_superficie":1,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Festividades y Rituales",
+    "registros_incendios":9,
+    "hectareas_reportadas":37.29,
+    "registros_con_superficie":9,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Festividades y rituales",
+    "registros_incendios":293,
+    "hectareas_reportadas":8442.42,
+    "registros_con_superficie":293,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Fogatas",
+    "registros_incendios":9726,
+    "hectareas_reportadas":426027.41,
+    "registros_con_superficie":9726,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Fogatas de Paseantes",
+    "registros_incendios":21,
+    "hectareas_reportadas":73.0,
+    "registros_con_superficie":21,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Fogatas de paseantes",
+    "registros_incendios":3,
+    "hectareas_reportadas":114.54,
+    "registros_con_superficie":3,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Fumadores",
+    "registros_incendios":6732,
+    "hectareas_reportadas":281607.76,
+    "registros_con_superficie":6732,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Horno de Carbon",
+    "registros_incendios":1,
+    "hectareas_reportadas":5.0,
+    "registros_con_superficie":1,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Intencional",
+    "registros_incendios":17981,
+    "hectareas_reportadas":1181371.8500000001,
+    "registros_con_superficie":17981,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Limpias de derecho de vía",
+    "registros_incendios":308,
+    "hectareas_reportadas":18473.13,
+    "registros_con_superficie":308,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Lineas Electricas",
+    "registros_incendios":2,
+    "hectareas_reportadas":9.5,
+    "registros_con_superficie":2,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Naturales",
+    "registros_incendios":1632,
+    "hectareas_reportadas":462008.49,
+    "registros_con_superficie":1632,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Ninguna \/ No aplica",
+    "registros_incendios":2,
+    "hectareas_reportadas":54.0,
+    "registros_con_superficie":2,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Otras Actividades Productivas",
+    "registros_incendios":222,
+    "hectareas_reportadas":2145.75,
+    "registros_con_superficie":222,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Otras Causas",
+    "registros_incendios":40,
+    "hectareas_reportadas":252.5,
+    "registros_con_superficie":40,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Otras actividades productivas",
+    "registros_incendios":1787,
+    "hectareas_reportadas":51435.57,
+    "registros_con_superficie":1787,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Otras causas",
+    "registros_incendios":5026,
+    "hectareas_reportadas":550142.65,
+    "registros_con_superficie":5026,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Quema de Basureros",
+    "registros_incendios":18,
+    "hectareas_reportadas":175.0,
+    "registros_con_superficie":18,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Quema de Pasto",
+    "registros_incendios":2,
+    "hectareas_reportadas":5.0,
+    "registros_con_superficie":2,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Quema de basureros",
+    "registros_incendios":2273,
+    "hectareas_reportadas":163979.73,
+    "registros_con_superficie":2273,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Quema de pasto",
+    "registros_incendios":2,
+    "hectareas_reportadas":7.0,
+    "registros_con_superficie":2,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Rayo",
+    "registros_incendios":1,
+    "hectareas_reportadas":130.0,
+    "registros_con_superficie":1,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Residuos de Aprovechamiento Forestal",
+    "registros_incendios":4,
+    "hectareas_reportadas":254.0,
+    "registros_con_superficie":4,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Residuos de aprovechamiento forestal",
+    "registros_incendios":245,
+    "hectareas_reportadas":7962.23,
+    "registros_con_superficie":245,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"Transportes",
+    "registros_incendios":203,
+    "hectareas_reportadas":13395.36,
+    "registros_con_superficie":203,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"actividades agropecuarias",
+    "registros_incendios":6,
+    "hectareas_reportadas":203.4,
+    "registros_con_superficie":6,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"actividades forestales",
+    "registros_incendios":1,
+    "hectareas_reportadas":25.0,
+    "registros_con_superficie":1,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"actividades ilícitas",
+    "registros_incendios":2,
+    "hectareas_reportadas":13.14,
+    "registros_con_superficie":2,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"cazadores",
+    "registros_incendios":2,
+    "hectareas_reportadas":4.5,
+    "registros_con_superficie":2,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"fogatas",
+    "registros_incendios":14,
+    "hectareas_reportadas":33.0,
+    "registros_con_superficie":14,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"intencional",
+    "registros_incendios":4,
+    "hectareas_reportadas":89.0,
+    "registros_con_superficie":4,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"otras Causas",
+    "registros_incendios":8,
+    "hectareas_reportadas":27.5,
+    "registros_con_superficie":8,
+    "cobertura_superficie_pct":100.0
+  },
+  {
+    "causa":"otras causas",
+    "registros_incendios":30,
+    "hectareas_reportadas":101.25,
+    "registros_con_superficie":30,
+    "cobertura_superficie_pct":100.0
+  }
+]

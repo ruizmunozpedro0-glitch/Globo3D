@@ -1,0 +1,961 @@
+﻿cve_ent,estado,fuente,tipo,anio_inicio_fuente,anio_fin_fuente,filas_agrupadas_disponibles,disponibilidad
+1,Aguascalientes,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+1,Aguascalientes,CENAPRED,Agrietamiento geológico,2000,2024,2,con_registros
+1,Aguascalientes,CENAPRED,Ciclón tropical,2000,2024,1,con_registros
+1,Aguascalientes,CENAPRED,Deslizamiento / derrumbe,2000,2024,2,con_registros
+1,Aguascalientes,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+1,Aguascalientes,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+1,Aguascalientes,CENAPRED,Helada,2000,2024,2,con_registros
+1,Aguascalientes,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+1,Aguascalientes,CENAPRED,Incendio forestal,2000,2024,22,con_registros
+1,Aguascalientes,CENAPRED,Inundación,2000,2024,2,con_registros
+1,Aguascalientes,CENAPRED,Lluvia intensa,2000,2024,13,con_registros
+1,Aguascalientes,CENAPRED,Lluvia intensa,2000,2024,13,con_registros
+1,Aguascalientes,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+1,Aguascalientes,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+1,Aguascalientes,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+1,Aguascalientes,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+1,Aguascalientes,CENAPRED,Sequía,2000,2024,2,con_registros
+1,Aguascalientes,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+1,Aguascalientes,CENAPRED,Temperatura extrema,2000,2024,6,con_registros
+1,Aguascalientes,CENAPRED,Temperaturas bajas,2000,2024,7,con_registros
+1,Aguascalientes,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+1,Aguascalientes,CENAPRED,Tormenta severa,2000,2024,0,sin_registros_en_esta_fuente
+1,Aguascalientes,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+1,Aguascalientes,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+1,Aguascalientes,CENAPRED,Vientos fuertes,2000,2024,1,con_registros
+1,Aguascalientes,SSN,Sismo instrumental,1990,2025,7,con_registros
+1,Aguascalientes,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+1,Aguascalientes,CONAGUA,Observación semáforo de sequía,2003,2022,55,con_registros
+1,Aguascalientes,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,0,sin_registros_en_esta_fuente
+1,Aguascalientes,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,0,sin_registros_en_esta_fuente
+2,Baja California,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+2,Baja California,CENAPRED,Agrietamiento geológico,2000,2024,1,con_registros
+2,Baja California,CENAPRED,Ciclón tropical,2000,2024,3,con_registros
+2,Baja California,CENAPRED,Deslizamiento / derrumbe,2000,2024,4,con_registros
+2,Baja California,CENAPRED,Deslizamiento de tierra,2000,2024,2,con_registros
+2,Baja California,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+2,Baja California,CENAPRED,Helada,2000,2024,2,con_registros
+2,Baja California,CENAPRED,Hundimiento de terreno,2000,2024,1,con_registros
+2,Baja California,CENAPRED,Incendio forestal,2000,2024,24,con_registros
+2,Baja California,CENAPRED,Inundación,2000,2024,1,con_registros
+2,Baja California,CENAPRED,Lluvia intensa,2000,2024,15,con_registros
+2,Baja California,CENAPRED,Lluvia intensa,2000,2024,15,con_registros
+2,Baja California,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+2,Baja California,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+2,Baja California,CENAPRED,Nevada,2000,2024,2,con_registros
+2,Baja California,CENAPRED,Remoción en masa,2000,2024,6,con_registros
+2,Baja California,CENAPRED,Sequía,2000,2024,0,sin_registros_en_esta_fuente
+2,Baja California,CENAPRED,Sismo,2000,2024,1,con_registros
+2,Baja California,CENAPRED,Temperatura extrema,2000,2024,16,con_registros
+2,Baja California,CENAPRED,Temperaturas bajas,2000,2024,19,con_registros
+2,Baja California,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+2,Baja California,CENAPRED,Tormenta severa,2000,2024,3,con_registros
+2,Baja California,CENAPRED,Tormenta tropical,2000,2024,1,con_registros
+2,Baja California,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+2,Baja California,CENAPRED,Vientos fuertes,2000,2024,3,con_registros
+2,Baja California,SSN,Sismo instrumental,1990,2025,34,con_registros
+2,Baja California,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+2,Baja California,CONAGUA,Observación semáforo de sequía,2003,2022,89,con_registros
+2,Baja California,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,3,con_registros
+2,Baja California,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,1,con_registros
+3,Baja California Sur,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,CENAPRED,Ciclón tropical,2000,2024,16,con_registros
+3,Baja California Sur,CENAPRED,Deslizamiento / derrumbe,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,CENAPRED,Helada,2000,2024,1,con_registros
+3,Baja California Sur,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,CENAPRED,Incendio forestal,2000,2024,21,con_registros
+3,Baja California Sur,CENAPRED,Inundación,2000,2024,2,con_registros
+3,Baja California Sur,CENAPRED,Lluvia intensa,2000,2024,13,con_registros
+3,Baja California Sur,CENAPRED,Lluvia intensa,2000,2024,13,con_registros
+3,Baja California Sur,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,CENAPRED,Sequía,2000,2024,1,con_registros
+3,Baja California Sur,CENAPRED,Sismo,2000,2024,1,con_registros
+3,Baja California Sur,CENAPRED,Temperatura extrema,2000,2024,12,con_registros
+3,Baja California Sur,CENAPRED,Temperaturas bajas,2000,2024,3,con_registros
+3,Baja California Sur,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,CENAPRED,Tormenta severa,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,CENAPRED,Tormenta tropical,2000,2024,1,con_registros
+3,Baja California Sur,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,CENAPRED,Vientos fuertes,2000,2024,0,sin_registros_en_esta_fuente
+3,Baja California Sur,SSN,Sismo instrumental,1990,2025,27,con_registros
+3,Baja California Sur,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+3,Baja California Sur,CONAGUA,Observación semáforo de sequía,2003,2022,74,con_registros
+3,Baja California Sur,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,5,con_registros
+3,Baja California Sur,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,4,con_registros
+4,Campeche,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+4,Campeche,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+4,Campeche,CENAPRED,Ciclón tropical,2000,2024,5,con_registros
+4,Campeche,CENAPRED,Deslizamiento / derrumbe,2000,2024,0,sin_registros_en_esta_fuente
+4,Campeche,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+4,Campeche,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+4,Campeche,CENAPRED,Helada,2000,2024,0,sin_registros_en_esta_fuente
+4,Campeche,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+4,Campeche,CENAPRED,Incendio forestal,2000,2024,23,con_registros
+4,Campeche,CENAPRED,Inundación,2000,2024,2,con_registros
+4,Campeche,CENAPRED,Lluvia intensa,2000,2024,16,con_registros
+4,Campeche,CENAPRED,Lluvia intensa,2000,2024,16,con_registros
+4,Campeche,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+4,Campeche,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+4,Campeche,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+4,Campeche,CENAPRED,Remoción en masa,2000,2024,1,con_registros
+4,Campeche,CENAPRED,Sequía,2000,2024,2,con_registros
+4,Campeche,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+4,Campeche,CENAPRED,Temperatura extrema,2000,2024,12,con_registros
+4,Campeche,CENAPRED,Temperaturas bajas,2000,2024,1,con_registros
+4,Campeche,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+4,Campeche,CENAPRED,Tormenta severa,2000,2024,1,con_registros
+4,Campeche,CENAPRED,Tormenta tropical,2000,2024,1,con_registros
+4,Campeche,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+4,Campeche,CENAPRED,Vientos fuertes,2000,2024,4,con_registros
+4,Campeche,SSN,Sismo instrumental,1990,2025,2,con_registros
+4,Campeche,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+4,Campeche,CONAGUA,Observación semáforo de sequía,2003,2022,80,con_registros
+4,Campeche,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,1,con_registros
+4,Campeche,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,1,con_registros
+5,Coahuila,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+5,Coahuila,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+5,Coahuila,CENAPRED,Ciclón tropical,2000,2024,3,con_registros
+5,Coahuila,CENAPRED,Deslizamiento / derrumbe,2000,2024,6,con_registros
+5,Coahuila,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+5,Coahuila,CENAPRED,Granizada,2000,2024,2,con_registros
+5,Coahuila,CENAPRED,Helada,2000,2024,2,con_registros
+5,Coahuila,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+5,Coahuila,CENAPRED,Incendio forestal,2000,2024,21,con_registros
+5,Coahuila,CENAPRED,Inundación,2000,2024,2,con_registros
+5,Coahuila,CENAPRED,Lluvia intensa,2000,2024,21,con_registros
+5,Coahuila,CENAPRED,Lluvia intensa,2000,2024,21,con_registros
+5,Coahuila,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+5,Coahuila,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+5,Coahuila,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+5,Coahuila,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+5,Coahuila,CENAPRED,Sequía,2000,2024,5,con_registros
+5,Coahuila,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+5,Coahuila,CENAPRED,Temperatura extrema,2000,2024,13,con_registros
+5,Coahuila,CENAPRED,Temperaturas bajas,2000,2024,17,con_registros
+5,Coahuila,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+5,Coahuila,CENAPRED,Tormenta severa,2000,2024,8,con_registros
+5,Coahuila,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+5,Coahuila,CENAPRED,Tornado,2000,2024,1,con_registros
+5,Coahuila,CENAPRED,Vientos fuertes,2000,2024,2,con_registros
+5,Coahuila,SSN,Sismo instrumental,1990,2025,17,con_registros
+5,Coahuila,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+5,Coahuila,CONAGUA,Observación semáforo de sequía,2003,2022,98,con_registros
+5,Coahuila,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,0,sin_registros_en_esta_fuente
+5,Coahuila,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,4,con_registros
+6,Colima,CENAPRED,Actividad volcánica,2000,2024,2,con_registros
+6,Colima,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Ciclón tropical,2000,2024,9,con_registros
+6,Colima,CENAPRED,Deslizamiento / derrumbe,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Helada,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Incendio forestal,2000,2024,19,con_registros
+6,Colima,CENAPRED,Inundación,2000,2024,1,con_registros
+6,Colima,CENAPRED,Lluvia intensa,2000,2024,13,con_registros
+6,Colima,CENAPRED,Lluvia intensa,2000,2024,13,con_registros
+6,Colima,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Remoción en masa,2000,2024,1,con_registros
+6,Colima,CENAPRED,Sequía,2000,2024,1,con_registros
+6,Colima,CENAPRED,Sismo,2000,2024,2,con_registros
+6,Colima,CENAPRED,Temperatura extrema,2000,2024,5,con_registros
+6,Colima,CENAPRED,Temperaturas bajas,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Tormenta severa,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+6,Colima,CENAPRED,Vientos fuertes,2000,2024,1,con_registros
+6,Colima,SSN,Sismo instrumental,1990,2025,34,con_registros
+6,Colima,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+6,Colima,CONAGUA,Observación semáforo de sequía,2003,2022,67,con_registros
+6,Colima,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,4,con_registros
+6,Colima,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,2,con_registros
+7,Chiapas,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+7,Chiapas,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+7,Chiapas,CENAPRED,Ciclón tropical,2000,2024,10,con_registros
+7,Chiapas,CENAPRED,Deslizamiento / derrumbe,2000,2024,3,con_registros
+7,Chiapas,CENAPRED,Deslizamiento de tierra,2000,2024,9,con_registros
+7,Chiapas,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+7,Chiapas,CENAPRED,Helada,2000,2024,1,con_registros
+7,Chiapas,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+7,Chiapas,CENAPRED,Incendio forestal,2000,2024,22,con_registros
+7,Chiapas,CENAPRED,Inundación,2000,2024,7,con_registros
+7,Chiapas,CENAPRED,Lluvia intensa,2000,2024,23,con_registros
+7,Chiapas,CENAPRED,Lluvia intensa,2000,2024,23,con_registros
+7,Chiapas,CENAPRED,Mar de fondo,2000,2024,1,con_registros
+7,Chiapas,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+7,Chiapas,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+7,Chiapas,CENAPRED,Remoción en masa,2000,2024,7,con_registros
+7,Chiapas,CENAPRED,Sequía,2000,2024,3,con_registros
+7,Chiapas,CENAPRED,Sismo,2000,2024,4,con_registros
+7,Chiapas,CENAPRED,Temperatura extrema,2000,2024,8,con_registros
+7,Chiapas,CENAPRED,Temperaturas bajas,2000,2024,7,con_registros
+7,Chiapas,CENAPRED,Tormenta eléctrica,2000,2024,1,con_registros
+7,Chiapas,CENAPRED,Tormenta severa,2000,2024,7,con_registros
+7,Chiapas,CENAPRED,Tormenta tropical,2000,2024,1,con_registros
+7,Chiapas,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+7,Chiapas,CENAPRED,Vientos fuertes,2000,2024,12,con_registros
+7,Chiapas,SSN,Sismo instrumental,1990,2025,36,con_registros
+7,Chiapas,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+7,Chiapas,CONAGUA,Observación semáforo de sequía,2003,2022,88,con_registros
+7,Chiapas,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,7,con_registros
+7,Chiapas,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,6,con_registros
+8,Chihuahua,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+8,Chihuahua,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+8,Chihuahua,CENAPRED,Ciclón tropical,2000,2024,2,con_registros
+8,Chihuahua,CENAPRED,Deslizamiento / derrumbe,2000,2024,3,con_registros
+8,Chihuahua,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+8,Chihuahua,CENAPRED,Granizada,2000,2024,1,con_registros
+8,Chihuahua,CENAPRED,Helada,2000,2024,1,con_registros
+8,Chihuahua,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+8,Chihuahua,CENAPRED,Incendio forestal,2000,2024,22,con_registros
+8,Chihuahua,CENAPRED,Inundación,2000,2024,5,con_registros
+8,Chihuahua,CENAPRED,Lluvia intensa,2000,2024,18,con_registros
+8,Chihuahua,CENAPRED,Lluvia intensa,2000,2024,18,con_registros
+8,Chihuahua,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+8,Chihuahua,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+8,Chihuahua,CENAPRED,Nevada,2000,2024,3,con_registros
+8,Chihuahua,CENAPRED,Remoción en masa,2000,2024,1,con_registros
+8,Chihuahua,CENAPRED,Sequía,2000,2024,10,con_registros
+8,Chihuahua,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+8,Chihuahua,CENAPRED,Temperatura extrema,2000,2024,14,con_registros
+8,Chihuahua,CENAPRED,Temperaturas bajas,2000,2024,23,con_registros
+8,Chihuahua,CENAPRED,Tormenta eléctrica,2000,2024,1,con_registros
+8,Chihuahua,CENAPRED,Tormenta severa,2000,2024,7,con_registros
+8,Chihuahua,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+8,Chihuahua,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+8,Chihuahua,CENAPRED,Vientos fuertes,2000,2024,6,con_registros
+8,Chihuahua,SSN,Sismo instrumental,1990,2025,22,con_registros
+8,Chihuahua,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+8,Chihuahua,CONAGUA,Observación semáforo de sequía,2003,2022,102,con_registros
+8,Chihuahua,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,2,con_registros
+8,Chihuahua,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,4,con_registros
+9,Ciudad de México,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+9,Ciudad de México,CENAPRED,Agrietamiento geológico,2000,2024,3,con_registros
+9,Ciudad de México,CENAPRED,Ciclón tropical,2000,2024,0,sin_registros_en_esta_fuente
+9,Ciudad de México,CENAPRED,Deslizamiento / derrumbe,2000,2024,10,con_registros
+9,Ciudad de México,CENAPRED,Deslizamiento de tierra,2000,2024,7,con_registros
+9,Ciudad de México,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+9,Ciudad de México,CENAPRED,Helada,2000,2024,2,con_registros
+9,Ciudad de México,CENAPRED,Hundimiento de terreno,2000,2024,3,con_registros
+9,Ciudad de México,CENAPRED,Incendio forestal,2000,2024,22,con_registros
+9,Ciudad de México,CENAPRED,Inundación,2000,2024,4,con_registros
+9,Ciudad de México,CENAPRED,Lluvia intensa,2000,2024,20,con_registros
+9,Ciudad de México,CENAPRED,Lluvia intensa,2000,2024,20,con_registros
+9,Ciudad de México,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+9,Ciudad de México,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+9,Ciudad de México,CENAPRED,Nevada,2000,2024,1,con_registros
+9,Ciudad de México,CENAPRED,Remoción en masa,2000,2024,7,con_registros
+9,Ciudad de México,CENAPRED,Sequía,2000,2024,0,sin_registros_en_esta_fuente
+9,Ciudad de México,CENAPRED,Sismo,2000,2024,4,con_registros
+9,Ciudad de México,CENAPRED,Temperatura extrema,2000,2024,3,con_registros
+9,Ciudad de México,CENAPRED,Temperaturas bajas,2000,2024,6,con_registros
+9,Ciudad de México,CENAPRED,Tormenta eléctrica,2000,2024,1,con_registros
+9,Ciudad de México,CENAPRED,Tormenta severa,2000,2024,4,con_registros
+9,Ciudad de México,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+9,Ciudad de México,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+9,Ciudad de México,CENAPRED,Vientos fuertes,2000,2024,9,con_registros
+9,Ciudad de México,SSN,Sismo instrumental,1990,2025,33,con_registros
+9,Ciudad de México,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+9,Ciudad de México,CONAGUA,Observación semáforo de sequía,2003,2022,60,con_registros
+9,Ciudad de México,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,0,sin_registros_en_esta_fuente
+9,Ciudad de México,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,0,sin_registros_en_esta_fuente
+10,Durango,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+10,Durango,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+10,Durango,CENAPRED,Ciclón tropical,2000,2024,4,con_registros
+10,Durango,CENAPRED,Deslizamiento / derrumbe,2000,2024,2,con_registros
+10,Durango,CENAPRED,Deslizamiento de tierra,2000,2024,2,con_registros
+10,Durango,CENAPRED,Granizada,2000,2024,1,con_registros
+10,Durango,CENAPRED,Helada,2000,2024,3,con_registros
+10,Durango,CENAPRED,Hundimiento de terreno,2000,2024,1,con_registros
+10,Durango,CENAPRED,Incendio forestal,2000,2024,20,con_registros
+10,Durango,CENAPRED,Inundación,2000,2024,4,con_registros
+10,Durango,CENAPRED,Lluvia intensa,2000,2024,15,con_registros
+10,Durango,CENAPRED,Lluvia intensa,2000,2024,15,con_registros
+10,Durango,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+10,Durango,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+10,Durango,CENAPRED,Nevada,2000,2024,1,con_registros
+10,Durango,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+10,Durango,CENAPRED,Sequía,2000,2024,8,con_registros
+10,Durango,CENAPRED,Sismo,2000,2024,1,con_registros
+10,Durango,CENAPRED,Temperatura extrema,2000,2024,6,con_registros
+10,Durango,CENAPRED,Temperaturas bajas,2000,2024,17,con_registros
+10,Durango,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+10,Durango,CENAPRED,Tormenta severa,2000,2024,2,con_registros
+10,Durango,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+10,Durango,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+10,Durango,CENAPRED,Vientos fuertes,2000,2024,2,con_registros
+10,Durango,SSN,Sismo instrumental,1990,2025,20,con_registros
+10,Durango,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+10,Durango,CONAGUA,Observación semáforo de sequía,2003,2022,97,con_registros
+10,Durango,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,2,con_registros
+10,Durango,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,6,con_registros
+11,Guanajuato,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+11,Guanajuato,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+11,Guanajuato,CENAPRED,Ciclón tropical,2000,2024,1,con_registros
+11,Guanajuato,CENAPRED,Deslizamiento / derrumbe,2000,2024,6,con_registros
+11,Guanajuato,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+11,Guanajuato,CENAPRED,Granizada,2000,2024,1,con_registros
+11,Guanajuato,CENAPRED,Helada,2000,2024,1,con_registros
+11,Guanajuato,CENAPRED,Hundimiento de terreno,2000,2024,1,con_registros
+11,Guanajuato,CENAPRED,Incendio forestal,2000,2024,22,con_registros
+11,Guanajuato,CENAPRED,Inundación,2000,2024,5,con_registros
+11,Guanajuato,CENAPRED,Lluvia intensa,2000,2024,22,con_registros
+11,Guanajuato,CENAPRED,Lluvia intensa,2000,2024,22,con_registros
+11,Guanajuato,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+11,Guanajuato,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+11,Guanajuato,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+11,Guanajuato,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+11,Guanajuato,CENAPRED,Sequía,2000,2024,3,con_registros
+11,Guanajuato,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+11,Guanajuato,CENAPRED,Temperatura extrema,2000,2024,8,con_registros
+11,Guanajuato,CENAPRED,Temperaturas bajas,2000,2024,6,con_registros
+11,Guanajuato,CENAPRED,Tormenta eléctrica,2000,2024,4,con_registros
+11,Guanajuato,CENAPRED,Tormenta severa,2000,2024,4,con_registros
+11,Guanajuato,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+11,Guanajuato,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+11,Guanajuato,CENAPRED,Vientos fuertes,2000,2024,3,con_registros
+11,Guanajuato,SSN,Sismo instrumental,1990,2025,24,con_registros
+11,Guanajuato,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+11,Guanajuato,CONAGUA,Observación semáforo de sequía,2003,2022,85,con_registros
+11,Guanajuato,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,1,con_registros
+11,Guanajuato,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,0,sin_registros_en_esta_fuente
+12,Guerrero,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+12,Guerrero,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+12,Guerrero,CENAPRED,Ciclón tropical,2000,2024,14,con_registros
+12,Guerrero,CENAPRED,Deslizamiento / derrumbe,2000,2024,2,con_registros
+12,Guerrero,CENAPRED,Deslizamiento de tierra,2000,2024,8,con_registros
+12,Guerrero,CENAPRED,Granizada,2000,2024,1,con_registros
+12,Guerrero,CENAPRED,Helada,2000,2024,0,sin_registros_en_esta_fuente
+12,Guerrero,CENAPRED,Hundimiento de terreno,2000,2024,2,con_registros
+12,Guerrero,CENAPRED,Incendio forestal,2000,2024,23,con_registros
+12,Guerrero,CENAPRED,Inundación,2000,2024,4,con_registros
+12,Guerrero,CENAPRED,Lluvia intensa,2000,2024,22,con_registros
+12,Guerrero,CENAPRED,Lluvia intensa,2000,2024,22,con_registros
+12,Guerrero,CENAPRED,Mar de fondo,2000,2024,1,con_registros
+12,Guerrero,CENAPRED,Marea de tormenta,2000,2024,3,con_registros
+12,Guerrero,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+12,Guerrero,CENAPRED,Remoción en masa,2000,2024,4,con_registros
+12,Guerrero,CENAPRED,Sequía,2000,2024,4,con_registros
+12,Guerrero,CENAPRED,Sismo,2000,2024,13,con_registros
+12,Guerrero,CENAPRED,Temperatura extrema,2000,2024,5,con_registros
+12,Guerrero,CENAPRED,Temperaturas bajas,2000,2024,0,sin_registros_en_esta_fuente
+12,Guerrero,CENAPRED,Tormenta eléctrica,2000,2024,3,con_registros
+12,Guerrero,CENAPRED,Tormenta severa,2000,2024,4,con_registros
+12,Guerrero,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+12,Guerrero,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+12,Guerrero,CENAPRED,Vientos fuertes,2000,2024,4,con_registros
+12,Guerrero,SSN,Sismo instrumental,1990,2025,36,con_registros
+12,Guerrero,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+12,Guerrero,CONAGUA,Observación semáforo de sequía,2003,2022,94,con_registros
+12,Guerrero,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,5,con_registros
+12,Guerrero,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,6,con_registros
+13,Hidalgo,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+13,Hidalgo,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+13,Hidalgo,CENAPRED,Ciclón tropical,2000,2024,5,con_registros
+13,Hidalgo,CENAPRED,Deslizamiento / derrumbe,2000,2024,4,con_registros
+13,Hidalgo,CENAPRED,Deslizamiento de tierra,2000,2024,6,con_registros
+13,Hidalgo,CENAPRED,Granizada,2000,2024,2,con_registros
+13,Hidalgo,CENAPRED,Helada,2000,2024,1,con_registros
+13,Hidalgo,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+13,Hidalgo,CENAPRED,Incendio forestal,2000,2024,21,con_registros
+13,Hidalgo,CENAPRED,Inundación,2000,2024,1,con_registros
+13,Hidalgo,CENAPRED,Lluvia intensa,2000,2024,18,con_registros
+13,Hidalgo,CENAPRED,Lluvia intensa,2000,2024,18,con_registros
+13,Hidalgo,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+13,Hidalgo,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+13,Hidalgo,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+13,Hidalgo,CENAPRED,Remoción en masa,2000,2024,2,con_registros
+13,Hidalgo,CENAPRED,Sequía,2000,2024,2,con_registros
+13,Hidalgo,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+13,Hidalgo,CENAPRED,Temperatura extrema,2000,2024,7,con_registros
+13,Hidalgo,CENAPRED,Temperaturas bajas,2000,2024,20,con_registros
+13,Hidalgo,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+13,Hidalgo,CENAPRED,Tormenta severa,2000,2024,4,con_registros
+13,Hidalgo,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+13,Hidalgo,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+13,Hidalgo,CENAPRED,Vientos fuertes,2000,2024,5,con_registros
+13,Hidalgo,SSN,Sismo instrumental,1990,2025,34,con_registros
+13,Hidalgo,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+13,Hidalgo,CONAGUA,Observación semáforo de sequía,2003,2022,86,con_registros
+13,Hidalgo,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,1,con_registros
+13,Hidalgo,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,1,con_registros
+14,Jalisco,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+14,Jalisco,CENAPRED,Agrietamiento geológico,2000,2024,1,con_registros
+14,Jalisco,CENAPRED,Ciclón tropical,2000,2024,10,con_registros
+14,Jalisco,CENAPRED,Deslizamiento / derrumbe,2000,2024,6,con_registros
+14,Jalisco,CENAPRED,Deslizamiento de tierra,2000,2024,4,con_registros
+14,Jalisco,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+14,Jalisco,CENAPRED,Helada,2000,2024,1,con_registros
+14,Jalisco,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+14,Jalisco,CENAPRED,Incendio forestal,2000,2024,21,con_registros
+14,Jalisco,CENAPRED,Inundación,2000,2024,4,con_registros
+14,Jalisco,CENAPRED,Lluvia intensa,2000,2024,22,con_registros
+14,Jalisco,CENAPRED,Lluvia intensa,2000,2024,22,con_registros
+14,Jalisco,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+14,Jalisco,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+14,Jalisco,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+14,Jalisco,CENAPRED,Remoción en masa,2000,2024,4,con_registros
+14,Jalisco,CENAPRED,Sequía,2000,2024,1,con_registros
+14,Jalisco,CENAPRED,Sismo,2000,2024,2,con_registros
+14,Jalisco,CENAPRED,Temperatura extrema,2000,2024,11,con_registros
+14,Jalisco,CENAPRED,Temperaturas bajas,2000,2024,9,con_registros
+14,Jalisco,CENAPRED,Tormenta eléctrica,2000,2024,2,con_registros
+14,Jalisco,CENAPRED,Tormenta severa,2000,2024,2,con_registros
+14,Jalisco,CENAPRED,Tormenta tropical,2000,2024,1,con_registros
+14,Jalisco,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+14,Jalisco,CENAPRED,Vientos fuertes,2000,2024,1,con_registros
+14,Jalisco,SSN,Sismo instrumental,1990,2025,36,con_registros
+14,Jalisco,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+14,Jalisco,CONAGUA,Observación semáforo de sequía,2003,2022,101,con_registros
+14,Jalisco,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,4,con_registros
+14,Jalisco,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,3,con_registros
+15,Estado de México,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+15,Estado de México,CENAPRED,Agrietamiento geológico,2000,2024,2,con_registros
+15,Estado de México,CENAPRED,Ciclón tropical,2000,2024,0,sin_registros_en_esta_fuente
+15,Estado de México,CENAPRED,Deslizamiento / derrumbe,2000,2024,8,con_registros
+15,Estado de México,CENAPRED,Deslizamiento de tierra,2000,2024,6,con_registros
+15,Estado de México,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+15,Estado de México,CENAPRED,Helada,2000,2024,1,con_registros
+15,Estado de México,CENAPRED,Hundimiento de terreno,2000,2024,1,con_registros
+15,Estado de México,CENAPRED,Incendio forestal,2000,2024,22,con_registros
+15,Estado de México,CENAPRED,Inundación,2000,2024,7,con_registros
+15,Estado de México,CENAPRED,Lluvia intensa,2000,2024,22,con_registros
+15,Estado de México,CENAPRED,Lluvia intensa,2000,2024,22,con_registros
+15,Estado de México,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+15,Estado de México,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+15,Estado de México,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+15,Estado de México,CENAPRED,Remoción en masa,2000,2024,5,con_registros
+15,Estado de México,CENAPRED,Sequía,2000,2024,1,con_registros
+15,Estado de México,CENAPRED,Sismo,2000,2024,2,con_registros
+15,Estado de México,CENAPRED,Temperatura extrema,2000,2024,1,con_registros
+15,Estado de México,CENAPRED,Temperaturas bajas,2000,2024,5,con_registros
+15,Estado de México,CENAPRED,Tormenta eléctrica,2000,2024,2,con_registros
+15,Estado de México,CENAPRED,Tormenta severa,2000,2024,9,con_registros
+15,Estado de México,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+15,Estado de México,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+15,Estado de México,CENAPRED,Vientos fuertes,2000,2024,3,con_registros
+15,Estado de México,SSN,Sismo instrumental,1990,2025,36,con_registros
+15,Estado de México,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+15,Estado de México,CONAGUA,Observación semáforo de sequía,2003,2022,84,con_registros
+15,Estado de México,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,0,sin_registros_en_esta_fuente
+15,Estado de México,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,2,con_registros
+16,Michoacán,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+16,Michoacán,CENAPRED,Agrietamiento geológico,2000,2024,1,con_registros
+16,Michoacán,CENAPRED,Ciclón tropical,2000,2024,7,con_registros
+16,Michoacán,CENAPRED,Deslizamiento / derrumbe,2000,2024,1,con_registros
+16,Michoacán,CENAPRED,Deslizamiento de tierra,2000,2024,2,con_registros
+16,Michoacán,CENAPRED,Granizada,2000,2024,5,con_registros
+16,Michoacán,CENAPRED,Helada,2000,2024,2,con_registros
+16,Michoacán,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+16,Michoacán,CENAPRED,Incendio forestal,2000,2024,20,con_registros
+16,Michoacán,CENAPRED,Inundación,2000,2024,4,con_registros
+16,Michoacán,CENAPRED,Lluvia intensa,2000,2024,23,con_registros
+16,Michoacán,CENAPRED,Lluvia intensa,2000,2024,23,con_registros
+16,Michoacán,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+16,Michoacán,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+16,Michoacán,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+16,Michoacán,CENAPRED,Remoción en masa,2000,2024,2,con_registros
+16,Michoacán,CENAPRED,Sequía,2000,2024,7,con_registros
+16,Michoacán,CENAPRED,Sismo,2000,2024,3,con_registros
+16,Michoacán,CENAPRED,Temperatura extrema,2000,2024,8,con_registros
+16,Michoacán,CENAPRED,Temperaturas bajas,2000,2024,12,con_registros
+16,Michoacán,CENAPRED,Tormenta eléctrica,2000,2024,1,con_registros
+16,Michoacán,CENAPRED,Tormenta severa,2000,2024,4,con_registros
+16,Michoacán,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+16,Michoacán,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+16,Michoacán,CENAPRED,Vientos fuertes,2000,2024,2,con_registros
+16,Michoacán,SSN,Sismo instrumental,1990,2025,36,con_registros
+16,Michoacán,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+16,Michoacán,CONAGUA,Observación semáforo de sequía,2003,2022,102,con_registros
+16,Michoacán,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,2,con_registros
+16,Michoacán,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,3,con_registros
+17,Morelos,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+17,Morelos,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+17,Morelos,CENAPRED,Ciclón tropical,2000,2024,1,con_registros
+17,Morelos,CENAPRED,Deslizamiento / derrumbe,2000,2024,1,con_registros
+17,Morelos,CENAPRED,Deslizamiento de tierra,2000,2024,4,con_registros
+17,Morelos,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+17,Morelos,CENAPRED,Helada,2000,2024,0,sin_registros_en_esta_fuente
+17,Morelos,CENAPRED,Hundimiento de terreno,2000,2024,1,con_registros
+17,Morelos,CENAPRED,Incendio forestal,2000,2024,20,con_registros
+17,Morelos,CENAPRED,Inundación,2000,2024,2,con_registros
+17,Morelos,CENAPRED,Lluvia intensa,2000,2024,19,con_registros
+17,Morelos,CENAPRED,Lluvia intensa,2000,2024,19,con_registros
+17,Morelos,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+17,Morelos,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+17,Morelos,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+17,Morelos,CENAPRED,Remoción en masa,2000,2024,2,con_registros
+17,Morelos,CENAPRED,Sequía,2000,2024,0,sin_registros_en_esta_fuente
+17,Morelos,CENAPRED,Sismo,2000,2024,1,con_registros
+17,Morelos,CENAPRED,Temperatura extrema,2000,2024,6,con_registros
+17,Morelos,CENAPRED,Temperaturas bajas,2000,2024,5,con_registros
+17,Morelos,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+17,Morelos,CENAPRED,Tormenta severa,2000,2024,0,sin_registros_en_esta_fuente
+17,Morelos,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+17,Morelos,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+17,Morelos,CENAPRED,Vientos fuertes,2000,2024,0,sin_registros_en_esta_fuente
+17,Morelos,SSN,Sismo instrumental,1990,2025,28,con_registros
+17,Morelos,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+17,Morelos,CONAGUA,Observación semáforo de sequía,2003,2022,61,con_registros
+17,Morelos,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,0,sin_registros_en_esta_fuente
+17,Morelos,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Ciclón tropical,2000,2024,9,con_registros
+18,Nayarit,CENAPRED,Deslizamiento / derrumbe,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Helada,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Incendio forestal,2000,2024,20,con_registros
+18,Nayarit,CENAPRED,Inundación,2000,2024,2,con_registros
+18,Nayarit,CENAPRED,Lluvia intensa,2000,2024,15,con_registros
+18,Nayarit,CENAPRED,Lluvia intensa,2000,2024,15,con_registros
+18,Nayarit,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Sequía,2000,2024,4,con_registros
+18,Nayarit,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Temperatura extrema,2000,2024,10,con_registros
+18,Nayarit,CENAPRED,Temperaturas bajas,2000,2024,1,con_registros
+18,Nayarit,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Tormenta severa,2000,2024,1,con_registros
+18,Nayarit,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,CENAPRED,Vientos fuertes,2000,2024,0,sin_registros_en_esta_fuente
+18,Nayarit,SSN,Sismo instrumental,1990,2025,25,con_registros
+18,Nayarit,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+18,Nayarit,CONAGUA,Observación semáforo de sequía,2003,2022,90,con_registros
+18,Nayarit,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,2,con_registros
+18,Nayarit,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,2,con_registros
+19,Nuevo León,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+19,Nuevo León,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+19,Nuevo León,CENAPRED,Ciclón tropical,2000,2024,7,con_registros
+19,Nuevo León,CENAPRED,Deslizamiento / derrumbe,2000,2024,4,con_registros
+19,Nuevo León,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+19,Nuevo León,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+19,Nuevo León,CENAPRED,Helada,2000,2024,1,con_registros
+19,Nuevo León,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+19,Nuevo León,CENAPRED,Incendio forestal,2000,2024,19,con_registros
+19,Nuevo León,CENAPRED,Inundación,2000,2024,1,con_registros
+19,Nuevo León,CENAPRED,Lluvia intensa,2000,2024,19,con_registros
+19,Nuevo León,CENAPRED,Lluvia intensa,2000,2024,19,con_registros
+19,Nuevo León,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+19,Nuevo León,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+19,Nuevo León,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+19,Nuevo León,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+19,Nuevo León,CENAPRED,Sequía,2000,2024,2,con_registros
+19,Nuevo León,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+19,Nuevo León,CENAPRED,Temperatura extrema,2000,2024,10,con_registros
+19,Nuevo León,CENAPRED,Temperaturas bajas,2000,2024,15,con_registros
+19,Nuevo León,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+19,Nuevo León,CENAPRED,Tormenta severa,2000,2024,3,con_registros
+19,Nuevo León,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+19,Nuevo León,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+19,Nuevo León,CENAPRED,Vientos fuertes,2000,2024,2,con_registros
+19,Nuevo León,SSN,Sismo instrumental,1990,2025,22,con_registros
+19,Nuevo León,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+19,Nuevo León,CONAGUA,Observación semáforo de sequía,2003,2022,89,con_registros
+19,Nuevo León,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,3,con_registros
+19,Nuevo León,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,2,con_registros
+20,Oaxaca,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+20,Oaxaca,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+20,Oaxaca,CENAPRED,Ciclón tropical,2000,2024,11,con_registros
+20,Oaxaca,CENAPRED,Deslizamiento / derrumbe,2000,2024,3,con_registros
+20,Oaxaca,CENAPRED,Deslizamiento de tierra,2000,2024,9,con_registros
+20,Oaxaca,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+20,Oaxaca,CENAPRED,Helada,2000,2024,2,con_registros
+20,Oaxaca,CENAPRED,Hundimiento de terreno,2000,2024,3,con_registros
+20,Oaxaca,CENAPRED,Incendio forestal,2000,2024,22,con_registros
+20,Oaxaca,CENAPRED,Inundación,2000,2024,3,con_registros
+20,Oaxaca,CENAPRED,Lluvia intensa,2000,2024,22,con_registros
+20,Oaxaca,CENAPRED,Lluvia intensa,2000,2024,22,con_registros
+20,Oaxaca,CENAPRED,Mar de fondo,2000,2024,1,con_registros
+20,Oaxaca,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+20,Oaxaca,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+20,Oaxaca,CENAPRED,Remoción en masa,2000,2024,5,con_registros
+20,Oaxaca,CENAPRED,Sequía,2000,2024,3,con_registros
+20,Oaxaca,CENAPRED,Sismo,2000,2024,6,con_registros
+20,Oaxaca,CENAPRED,Temperatura extrema,2000,2024,7,con_registros
+20,Oaxaca,CENAPRED,Temperaturas bajas,2000,2024,6,con_registros
+20,Oaxaca,CENAPRED,Tormenta eléctrica,2000,2024,1,con_registros
+20,Oaxaca,CENAPRED,Tormenta severa,2000,2024,6,con_registros
+20,Oaxaca,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+20,Oaxaca,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+20,Oaxaca,CENAPRED,Vientos fuertes,2000,2024,4,con_registros
+20,Oaxaca,SSN,Sismo instrumental,1990,2025,36,con_registros
+20,Oaxaca,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+20,Oaxaca,CONAGUA,Observación semáforo de sequía,2003,2022,93,con_registros
+20,Oaxaca,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,8,con_registros
+20,Oaxaca,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,8,con_registros
+21,Puebla,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+21,Puebla,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+21,Puebla,CENAPRED,Ciclón tropical,2000,2024,6,con_registros
+21,Puebla,CENAPRED,Deslizamiento / derrumbe,2000,2024,4,con_registros
+21,Puebla,CENAPRED,Deslizamiento de tierra,2000,2024,7,con_registros
+21,Puebla,CENAPRED,Granizada,2000,2024,3,con_registros
+21,Puebla,CENAPRED,Helada,2000,2024,3,con_registros
+21,Puebla,CENAPRED,Hundimiento de terreno,2000,2024,1,con_registros
+21,Puebla,CENAPRED,Incendio forestal,2000,2024,21,con_registros
+21,Puebla,CENAPRED,Inundación,2000,2024,5,con_registros
+21,Puebla,CENAPRED,Lluvia intensa,2000,2024,21,con_registros
+21,Puebla,CENAPRED,Lluvia intensa,2000,2024,21,con_registros
+21,Puebla,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+21,Puebla,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+21,Puebla,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+21,Puebla,CENAPRED,Remoción en masa,2000,2024,3,con_registros
+21,Puebla,CENAPRED,Sequía,2000,2024,7,con_registros
+21,Puebla,CENAPRED,Sismo,2000,2024,2,con_registros
+21,Puebla,CENAPRED,Temperatura extrema,2000,2024,4,con_registros
+21,Puebla,CENAPRED,Temperaturas bajas,2000,2024,19,con_registros
+21,Puebla,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+21,Puebla,CENAPRED,Tormenta severa,2000,2024,5,con_registros
+21,Puebla,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+21,Puebla,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+21,Puebla,CENAPRED,Vientos fuertes,2000,2024,4,con_registros
+21,Puebla,SSN,Sismo instrumental,1990,2025,36,con_registros
+21,Puebla,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+21,Puebla,CONAGUA,Observación semáforo de sequía,2003,2022,84,con_registros
+21,Puebla,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,1,con_registros
+21,Puebla,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,2,con_registros
+22,Querétaro,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Ciclón tropical,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Deslizamiento / derrumbe,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Helada,2000,2024,1,con_registros
+22,Querétaro,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Incendio forestal,2000,2024,22,con_registros
+22,Querétaro,CENAPRED,Inundación,2000,2024,1,con_registros
+22,Querétaro,CENAPRED,Lluvia intensa,2000,2024,15,con_registros
+22,Querétaro,CENAPRED,Lluvia intensa,2000,2024,15,con_registros
+22,Querétaro,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Sequía,2000,2024,4,con_registros
+22,Querétaro,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Temperatura extrema,2000,2024,2,con_registros
+22,Querétaro,CENAPRED,Temperaturas bajas,2000,2024,10,con_registros
+22,Querétaro,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Tormenta severa,2000,2024,2,con_registros
+22,Querétaro,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+22,Querétaro,CENAPRED,Vientos fuertes,2000,2024,1,con_registros
+22,Querétaro,SSN,Sismo instrumental,1990,2025,17,con_registros
+22,Querétaro,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+22,Querétaro,CONAGUA,Observación semáforo de sequía,2003,2022,82,con_registros
+22,Querétaro,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,0,sin_registros_en_esta_fuente
+22,Querétaro,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Ciclón tropical,2000,2024,8,con_registros
+23,Quintana Roo,CENAPRED,Deslizamiento / derrumbe,2000,2024,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Granizada,2000,2024,1,con_registros
+23,Quintana Roo,CENAPRED,Helada,2000,2024,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Incendio forestal,2000,2024,22,con_registros
+23,Quintana Roo,CENAPRED,Inundación,2000,2024,1,con_registros
+23,Quintana Roo,CENAPRED,Lluvia intensa,2000,2024,13,con_registros
+23,Quintana Roo,CENAPRED,Lluvia intensa,2000,2024,13,con_registros
+23,Quintana Roo,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Sequía,2000,2024,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Sismo,2000,2024,1,con_registros
+23,Quintana Roo,CENAPRED,Temperatura extrema,2000,2024,11,con_registros
+23,Quintana Roo,CENAPRED,Temperaturas bajas,2000,2024,1,con_registros
+23,Quintana Roo,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Tormenta severa,2000,2024,2,con_registros
+23,Quintana Roo,CENAPRED,Tormenta tropical,2000,2024,1,con_registros
+23,Quintana Roo,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+23,Quintana Roo,CENAPRED,Vientos fuertes,2000,2024,3,con_registros
+23,Quintana Roo,SSN,Sismo instrumental,1990,2025,2,con_registros
+23,Quintana Roo,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+23,Quintana Roo,CONAGUA,Observación semáforo de sequía,2003,2022,77,con_registros
+23,Quintana Roo,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,2,con_registros
+23,Quintana Roo,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,1,con_registros
+24,San Luis Potosí,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+24,San Luis Potosí,CENAPRED,Agrietamiento geológico,2000,2024,1,con_registros
+24,San Luis Potosí,CENAPRED,Ciclón tropical,2000,2024,2,con_registros
+24,San Luis Potosí,CENAPRED,Deslizamiento / derrumbe,2000,2024,1,con_registros
+24,San Luis Potosí,CENAPRED,Deslizamiento de tierra,2000,2024,1,con_registros
+24,San Luis Potosí,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+24,San Luis Potosí,CENAPRED,Helada,2000,2024,2,con_registros
+24,San Luis Potosí,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+24,San Luis Potosí,CENAPRED,Incendio forestal,2000,2024,22,con_registros
+24,San Luis Potosí,CENAPRED,Inundación,2000,2024,4,con_registros
+24,San Luis Potosí,CENAPRED,Lluvia intensa,2000,2024,16,con_registros
+24,San Luis Potosí,CENAPRED,Lluvia intensa,2000,2024,16,con_registros
+24,San Luis Potosí,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+24,San Luis Potosí,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+24,San Luis Potosí,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+24,San Luis Potosí,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+24,San Luis Potosí,CENAPRED,Sequía,2000,2024,7,con_registros
+24,San Luis Potosí,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+24,San Luis Potosí,CENAPRED,Temperatura extrema,2000,2024,14,con_registros
+24,San Luis Potosí,CENAPRED,Temperaturas bajas,2000,2024,12,con_registros
+24,San Luis Potosí,CENAPRED,Tormenta eléctrica,2000,2024,2,con_registros
+24,San Luis Potosí,CENAPRED,Tormenta severa,2000,2024,5,con_registros
+24,San Luis Potosí,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+24,San Luis Potosí,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+24,San Luis Potosí,CENAPRED,Vientos fuertes,2000,2024,4,con_registros
+24,San Luis Potosí,SSN,Sismo instrumental,1990,2025,29,con_registros
+24,San Luis Potosí,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+24,San Luis Potosí,CONAGUA,Observación semáforo de sequía,2003,2022,88,con_registros
+24,San Luis Potosí,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,0,sin_registros_en_esta_fuente
+24,San Luis Potosí,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,1,con_registros
+25,Sinaloa,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+25,Sinaloa,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+25,Sinaloa,CENAPRED,Ciclón tropical,2000,2024,9,con_registros
+25,Sinaloa,CENAPRED,Deslizamiento / derrumbe,2000,2024,2,con_registros
+25,Sinaloa,CENAPRED,Deslizamiento de tierra,2000,2024,1,con_registros
+25,Sinaloa,CENAPRED,Granizada,2000,2024,1,con_registros
+25,Sinaloa,CENAPRED,Helada,2000,2024,1,con_registros
+25,Sinaloa,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+25,Sinaloa,CENAPRED,Incendio forestal,2000,2024,21,con_registros
+25,Sinaloa,CENAPRED,Inundación,2000,2024,4,con_registros
+25,Sinaloa,CENAPRED,Lluvia intensa,2000,2024,18,con_registros
+25,Sinaloa,CENAPRED,Lluvia intensa,2000,2024,18,con_registros
+25,Sinaloa,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+25,Sinaloa,CENAPRED,Marea de tormenta,2000,2024,1,con_registros
+25,Sinaloa,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+25,Sinaloa,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+25,Sinaloa,CENAPRED,Sequía,2000,2024,6,con_registros
+25,Sinaloa,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+25,Sinaloa,CENAPRED,Temperatura extrema,2000,2024,10,con_registros
+25,Sinaloa,CENAPRED,Temperaturas bajas,2000,2024,5,con_registros
+25,Sinaloa,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+25,Sinaloa,CENAPRED,Tormenta severa,2000,2024,4,con_registros
+25,Sinaloa,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+25,Sinaloa,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+25,Sinaloa,CENAPRED,Vientos fuertes,2000,2024,1,con_registros
+25,Sinaloa,SSN,Sismo instrumental,1990,2025,17,con_registros
+25,Sinaloa,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+25,Sinaloa,CONAGUA,Observación semáforo de sequía,2003,2022,104,con_registros
+25,Sinaloa,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,2,con_registros
+25,Sinaloa,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,4,con_registros
+26,Sonora,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+26,Sonora,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+26,Sonora,CENAPRED,Ciclón tropical,2000,2024,10,con_registros
+26,Sonora,CENAPRED,Deslizamiento / derrumbe,2000,2024,5,con_registros
+26,Sonora,CENAPRED,Deslizamiento de tierra,2000,2024,1,con_registros
+26,Sonora,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+26,Sonora,CENAPRED,Helada,2000,2024,3,con_registros
+26,Sonora,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+26,Sonora,CENAPRED,Incendio forestal,2000,2024,23,con_registros
+26,Sonora,CENAPRED,Inundación,2000,2024,3,con_registros
+26,Sonora,CENAPRED,Lluvia intensa,2000,2024,19,con_registros
+26,Sonora,CENAPRED,Lluvia intensa,2000,2024,19,con_registros
+26,Sonora,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+26,Sonora,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+26,Sonora,CENAPRED,Nevada,2000,2024,1,con_registros
+26,Sonora,CENAPRED,Remoción en masa,2000,2024,1,con_registros
+26,Sonora,CENAPRED,Sequía,2000,2024,6,con_registros
+26,Sonora,CENAPRED,Sismo,2000,2024,1,con_registros
+26,Sonora,CENAPRED,Temperatura extrema,2000,2024,15,con_registros
+26,Sonora,CENAPRED,Temperaturas bajas,2000,2024,21,con_registros
+26,Sonora,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+26,Sonora,CENAPRED,Tormenta severa,2000,2024,5,con_registros
+26,Sonora,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+26,Sonora,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+26,Sonora,CENAPRED,Vientos fuertes,2000,2024,4,con_registros
+26,Sonora,SSN,Sismo instrumental,1990,2025,26,con_registros
+26,Sonora,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+26,Sonora,CONAGUA,Observación semáforo de sequía,2003,2022,116,con_registros
+26,Sonora,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,2,con_registros
+26,Sonora,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,3,con_registros
+27,Tabasco,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Ciclón tropical,2000,2024,4,con_registros
+27,Tabasco,CENAPRED,Deslizamiento / derrumbe,2000,2024,3,con_registros
+27,Tabasco,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Helada,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Incendio forestal,2000,2024,19,con_registros
+27,Tabasco,CENAPRED,Inundación,2000,2024,4,con_registros
+27,Tabasco,CENAPRED,Lluvia intensa,2000,2024,20,con_registros
+27,Tabasco,CENAPRED,Lluvia intensa,2000,2024,20,con_registros
+27,Tabasco,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Sequía,2000,2024,2,con_registros
+27,Tabasco,CENAPRED,Sismo,2000,2024,1,con_registros
+27,Tabasco,CENAPRED,Temperatura extrema,2000,2024,10,con_registros
+27,Tabasco,CENAPRED,Temperaturas bajas,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Tormenta severa,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+27,Tabasco,CENAPRED,Vientos fuertes,2000,2024,2,con_registros
+27,Tabasco,SSN,Sismo instrumental,1990,2025,31,con_registros
+27,Tabasco,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+27,Tabasco,CONAGUA,Observación semáforo de sequía,2003,2022,77,con_registros
+27,Tabasco,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,1,con_registros
+27,Tabasco,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,2,con_registros
+28,Tamaulipas,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Ciclón tropical,2000,2024,7,con_registros
+28,Tamaulipas,CENAPRED,Deslizamiento / derrumbe,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Helada,2000,2024,1,con_registros
+28,Tamaulipas,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Incendio forestal,2000,2024,21,con_registros
+28,Tamaulipas,CENAPRED,Inundación,2000,2024,3,con_registros
+28,Tamaulipas,CENAPRED,Lluvia intensa,2000,2024,20,con_registros
+28,Tamaulipas,CENAPRED,Lluvia intensa,2000,2024,20,con_registros
+28,Tamaulipas,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Sequía,2000,2024,3,con_registros
+28,Tamaulipas,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Temperatura extrema,2000,2024,13,con_registros
+28,Tamaulipas,CENAPRED,Temperaturas bajas,2000,2024,14,con_registros
+28,Tamaulipas,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Tormenta severa,2000,2024,3,con_registros
+28,Tamaulipas,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+28,Tamaulipas,CENAPRED,Vientos fuertes,2000,2024,3,con_registros
+28,Tamaulipas,SSN,Sismo instrumental,1990,2025,18,con_registros
+28,Tamaulipas,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+28,Tamaulipas,CONAGUA,Observación semáforo de sequía,2003,2022,104,con_registros
+28,Tamaulipas,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,3,con_registros
+28,Tamaulipas,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,3,con_registros
+29,Tlaxcala,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+29,Tlaxcala,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+29,Tlaxcala,CENAPRED,Ciclón tropical,2000,2024,1,con_registros
+29,Tlaxcala,CENAPRED,Deslizamiento / derrumbe,2000,2024,0,sin_registros_en_esta_fuente
+29,Tlaxcala,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+29,Tlaxcala,CENAPRED,Granizada,2000,2024,1,con_registros
+29,Tlaxcala,CENAPRED,Helada,2000,2024,3,con_registros
+29,Tlaxcala,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+29,Tlaxcala,CENAPRED,Incendio forestal,2000,2024,21,con_registros
+29,Tlaxcala,CENAPRED,Inundación,2000,2024,1,con_registros
+29,Tlaxcala,CENAPRED,Lluvia intensa,2000,2024,14,con_registros
+29,Tlaxcala,CENAPRED,Lluvia intensa,2000,2024,14,con_registros
+29,Tlaxcala,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+29,Tlaxcala,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+29,Tlaxcala,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+29,Tlaxcala,CENAPRED,Remoción en masa,2000,2024,1,con_registros
+29,Tlaxcala,CENAPRED,Sequía,2000,2024,2,con_registros
+29,Tlaxcala,CENAPRED,Sismo,2000,2024,1,con_registros
+29,Tlaxcala,CENAPRED,Temperatura extrema,2000,2024,3,con_registros
+29,Tlaxcala,CENAPRED,Temperaturas bajas,2000,2024,10,con_registros
+29,Tlaxcala,CENAPRED,Tormenta eléctrica,2000,2024,1,con_registros
+29,Tlaxcala,CENAPRED,Tormenta severa,2000,2024,3,con_registros
+29,Tlaxcala,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+29,Tlaxcala,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+29,Tlaxcala,CENAPRED,Vientos fuertes,2000,2024,2,con_registros
+29,Tlaxcala,SSN,Sismo instrumental,1990,2025,22,con_registros
+29,Tlaxcala,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+29,Tlaxcala,CONAGUA,Observación semáforo de sequía,2003,2022,63,con_registros
+29,Tlaxcala,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,0,sin_registros_en_esta_fuente
+29,Tlaxcala,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,0,sin_registros_en_esta_fuente
+30,Veracruz,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+30,Veracruz,CENAPRED,Agrietamiento geológico,2000,2024,1,con_registros
+30,Veracruz,CENAPRED,Ciclón tropical,2000,2024,10,con_registros
+30,Veracruz,CENAPRED,Deslizamiento / derrumbe,2000,2024,3,con_registros
+30,Veracruz,CENAPRED,Deslizamiento de tierra,2000,2024,6,con_registros
+30,Veracruz,CENAPRED,Granizada,2000,2024,2,con_registros
+30,Veracruz,CENAPRED,Helada,2000,2024,4,con_registros
+30,Veracruz,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+30,Veracruz,CENAPRED,Incendio forestal,2000,2024,21,con_registros
+30,Veracruz,CENAPRED,Inundación,2000,2024,11,con_registros
+30,Veracruz,CENAPRED,Lluvia intensa,2000,2024,23,con_registros
+30,Veracruz,CENAPRED,Lluvia intensa,2000,2024,23,con_registros
+30,Veracruz,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+30,Veracruz,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+30,Veracruz,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+30,Veracruz,CENAPRED,Remoción en masa,2000,2024,7,con_registros
+30,Veracruz,CENAPRED,Sequía,2000,2024,5,con_registros
+30,Veracruz,CENAPRED,Sismo,2000,2024,2,con_registros
+30,Veracruz,CENAPRED,Temperatura extrema,2000,2024,12,con_registros
+30,Veracruz,CENAPRED,Temperaturas bajas,2000,2024,15,con_registros
+30,Veracruz,CENAPRED,Tormenta eléctrica,2000,2024,2,con_registros
+30,Veracruz,CENAPRED,Tormenta severa,2000,2024,8,con_registros
+30,Veracruz,CENAPRED,Tormenta tropical,2000,2024,2,con_registros
+30,Veracruz,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+30,Veracruz,CENAPRED,Vientos fuertes,2000,2024,12,con_registros
+30,Veracruz,SSN,Sismo instrumental,1990,2025,36,con_registros
+30,Veracruz,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+30,Veracruz,CONAGUA,Observación semáforo de sequía,2003,2022,99,con_registros
+30,Veracruz,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,11,con_registros
+30,Veracruz,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,5,con_registros
+31,Yucatán,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Ciclón tropical,2000,2024,3,con_registros
+31,Yucatán,CENAPRED,Deslizamiento / derrumbe,2000,2024,2,con_registros
+31,Yucatán,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Helada,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Incendio forestal,2000,2024,22,con_registros
+31,Yucatán,CENAPRED,Inundación,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Lluvia intensa,2000,2024,7,con_registros
+31,Yucatán,CENAPRED,Lluvia intensa,2000,2024,7,con_registros
+31,Yucatán,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Nevada,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Sequía,2000,2024,2,con_registros
+31,Yucatán,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Temperatura extrema,2000,2024,9,con_registros
+31,Yucatán,CENAPRED,Temperaturas bajas,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Tormenta eléctrica,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Tormenta severa,2000,2024,1,con_registros
+31,Yucatán,CENAPRED,Tormenta tropical,2000,2024,1,con_registros
+31,Yucatán,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+31,Yucatán,CENAPRED,Vientos fuertes,2000,2024,2,con_registros
+31,Yucatán,SSN,Sismo instrumental,1990,2025,3,con_registros
+31,Yucatán,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+31,Yucatán,CONAGUA,Observación semáforo de sequía,2003,2022,77,con_registros
+31,Yucatán,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,1,con_registros
+31,Yucatán,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,1,con_registros
+32,Zacatecas,CENAPRED,Actividad volcánica,2000,2024,0,sin_registros_en_esta_fuente
+32,Zacatecas,CENAPRED,Agrietamiento geológico,2000,2024,0,sin_registros_en_esta_fuente
+32,Zacatecas,CENAPRED,Ciclón tropical,2000,2024,2,con_registros
+32,Zacatecas,CENAPRED,Deslizamiento / derrumbe,2000,2024,1,con_registros
+32,Zacatecas,CENAPRED,Deslizamiento de tierra,2000,2024,0,sin_registros_en_esta_fuente
+32,Zacatecas,CENAPRED,Granizada,2000,2024,0,sin_registros_en_esta_fuente
+32,Zacatecas,CENAPRED,Helada,2000,2024,6,con_registros
+32,Zacatecas,CENAPRED,Hundimiento de terreno,2000,2024,0,sin_registros_en_esta_fuente
+32,Zacatecas,CENAPRED,Incendio forestal,2000,2024,23,con_registros
+32,Zacatecas,CENAPRED,Inundación,2000,2024,3,con_registros
+32,Zacatecas,CENAPRED,Lluvia intensa,2000,2024,18,con_registros
+32,Zacatecas,CENAPRED,Lluvia intensa,2000,2024,18,con_registros
+32,Zacatecas,CENAPRED,Mar de fondo,2000,2024,0,sin_registros_en_esta_fuente
+32,Zacatecas,CENAPRED,Marea de tormenta,2000,2024,0,sin_registros_en_esta_fuente
+32,Zacatecas,CENAPRED,Nevada,2000,2024,1,con_registros
+32,Zacatecas,CENAPRED,Remoción en masa,2000,2024,0,sin_registros_en_esta_fuente
+32,Zacatecas,CENAPRED,Sequía,2000,2024,8,con_registros
+32,Zacatecas,CENAPRED,Sismo,2000,2024,0,sin_registros_en_esta_fuente
+32,Zacatecas,CENAPRED,Temperatura extrema,2000,2024,3,con_registros
+32,Zacatecas,CENAPRED,Temperaturas bajas,2000,2024,14,con_registros
+32,Zacatecas,CENAPRED,Tormenta eléctrica,2000,2024,1,con_registros
+32,Zacatecas,CENAPRED,Tormenta severa,2000,2024,5,con_registros
+32,Zacatecas,CENAPRED,Tormenta tropical,2000,2024,0,sin_registros_en_esta_fuente
+32,Zacatecas,CENAPRED,Tornado,2000,2024,0,sin_registros_en_esta_fuente
+32,Zacatecas,CENAPRED,Vientos fuertes,2000,2024,2,con_registros
+32,Zacatecas,SSN,Sismo instrumental,1990,2025,19,con_registros
+32,Zacatecas,CONAFOR,Incendio forestal,2012,2025,14,con_registros
+32,Zacatecas,CONAGUA,Observación semáforo de sequía,2003,2022,84,con_registros
+32,Zacatecas,DECLARATORIA_DESASTRE,Declaratoria de desastre,2000,2025,1,con_registros
+32,Zacatecas,DECLARATORIA_EMERGENCIA,Declaratoria de emergencia,2000,2025,4,con_registros

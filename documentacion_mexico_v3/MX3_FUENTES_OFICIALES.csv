@@ -1,0 +1,8 @@
+﻿institucion,periodo,unidad_analisis,unidad_indicadores,url_origen
+CENAPRED,2000–2024,registro de impacto documentado,MXN millones nominales (NO dólares; sin ajuste por inflación),https://www.atlasnacionalderiesgos.gob.mx/descargas/Basehistorica_2000_a_2024.xlsx
+SSN,1990–2025,sismo instrumental localizado por epicentro dentro de polígono INEGI,"magnitud, km, grados; no implica daños",http://www2.ssn.unam.mx:8080/catalogo/
+CONAGUA,2003–2022,observación semáforo por municipio y fecha,"categorías textuales de fuente, no D0–D4",https://datos.conagua.gob.mx/docs/DatosAbiertos/Tabla_municipios_presentaron_sequia_meteorologica.csv
+CONAGUA corte 2026,2026-09-30,fotografía aislada de municipio / estado,fuera del periodo 1990–2025,https://datos.conagua.gob.mx/docs/DatosAbiertos/Monitor_de_Sequia_en_Mexico.zip
+CONAFOR,2012–2025,registro de incendio forestal,hectáreas,https://www.gob.mx/conafor
+EM-DAT,1990–2025,registro país-desastre,RF experimental separado; no se desagrega a estados,https://public.emdat.be/
+INEGI,2025 límites / 2020 población,polígono estatal y dato censal,cve_ent 01–32,https://gaia.inegi.org.mx/wscatgeo/v2/geo/mgee/

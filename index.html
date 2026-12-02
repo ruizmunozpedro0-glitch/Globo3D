@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Desastres naturales en el mundo | Globo 3D</title>
+<!-- CSS oficial de MapLibre 6.15.0: estilos de los controles del mapa. -->
+<link href="https://unpkg.com/maplibre-gl@6.15.0/dist/maplibre-gl.css" rel="stylesheet"/>
+<!-- Estilos propios: colores morados, distribución y versión para móviles. -->
+<link href="css/styles.css?v=20261202-dashboard" rel="stylesheet"/>
+</head>
+<body>
+<!-- Encabezado informativo del proyecto universitario. -->
+<a class="salto-contenido" href="#map">Saltar al globo interactivo</a>
+<header>
+<div>
+<small>ITSR · Análisis y Exploración de Datos</small>
+<h1>Desastres naturales en el mundo</h1>
+<p>Exploración geográfica <span id="periodo-activo">1990–2025</span></p>
+</div>
+<div class="controles-camara">
+<button id="centrar-globo" type="button">Centrar globo</button>
+<button id="mexico" type="button">Enfocar México</button>
+</div>
+</header><section aria-label="Filtros generales del mapa mundial" class="filtros-franja"><div class="filtros-cabecera"><h2>Filtros interactivos</h2><button aria-controls="leyenda" aria-expanded="true" aria-label="Ocultar filtros interactivos" class="pestana-filtros boton-colapsar-filtros" id="alternar-filtros" title="Ocultar filtros" type="button">
+<span aria-hidden="true" class="pestana-flecha">❮</span>
+</button></div><section aria-label="Filtros y leyenda temática" class="leyenda" id="leyenda"><div class="filtros-campos"><div class="filtro-campo"><label for="seleccionar-pais">Consultar país o territorio</label>
+<select aria-label="Consultar cualquiera de los 224 países y territorios" id="seleccionar-pais">
+<option value="">Selecciona en el globo o busca aquí…</option>
+</select></div><div class="filtro-campo"><label for="variable-tematica">Variable / indicador</label>
+<select id="variable-tematica">
+<option value="desastres_registrados">Registros de desastres</option>
+<option value="fallecidos_reportados">Fallecidos reportados</option>
+<option value="afectados_reportados">Personas afectadas</option>
+<option value="danios_reportados_miles_usd">Daños económicos (miles USD)</option>
+<option value="poblacion">Población</option>
+<option value="pib">PIB (USD corrientes)</option>
+<option value="superficie_km2">Superficie (km²)</option>
+</select></div><div class="filtro-campo"><label for="modo-datos">Origen de los indicadores</label>
+<select aria-label="Datos reportados o complementados con Random Forest" id="modo-datos">
+<option value="reportado">Solo reportado · EM-DAT (predeterminado)</option>
+<option value="rf">Reportado + Random Forest experimental</option>
+</select></div><div class="bloque-tipo-desastre filtro-campo" id="bloque-tipo-desastre">
+<label for="tipo-desastre">Tipo de desastre (EM-DAT)</label>
+<select id="tipo-desastre">
+<option value="todos">Todos los tipos de desastre</option>
+</select>
+</div><div class="filtro-campo filtro-anio"><label for="anio-inicial">Año inicial</label><input aria-describedby="aviso-filtros" autocomplete="off" id="anio-inicial" inputmode="numeric" max="2025" min="1990" step="1" type="number" value="1990"/></div><div class="filtro-campo filtro-anio"><label for="anio-final">Año final</label><input aria-describedby="aviso-filtros" autocomplete="off" id="anio-final" inputmode="numeric" max="2025" min="1990" step="1" type="number" value="2025"/></div><div class="filtro-campo filtro-restablecer"><button class="btn-secundario" id="restablecer-filtros" type="button">Restablecer filtros</button></div></div><p class="mensaje-filtros filtros-aviso" id="aviso-filtros" role="alert"></p></section></section>
+<main id="distribucion-principal">
+<!-- Es el contenedor requerido por el ejemplo oficial de MapLibre. -->
+<div class="mapa-area">
+<div aria-label="Globo terráqueo interactivo. Arrastra para girar, utiliza el zoom o selecciona un país." id="map" role="application"></div>
+<!-- Pestaña retráctil: solo controla la visibilidad, nunca cambia los filtros. -->
+<!-- ACTIVIDAD 4: filtros de variable, indicador y periodo; actualización automática. -->
+<section aria-label="Leyenda de colores e información de los filtros activos" class="leyenda-mapa" id="leyenda-mapa"><h3 id="nombre-leyenda">Registros país-desastre</h3><div aria-live="polite" id="rangos-leyenda"></div><p class="nota-leyenda">El amarillo, naranja y rojo representan intensidad relativa de los datos del periodo; NO son una evaluación de riesgo, peligrosidad o probabilidad futura. Color gris = dato no disponible. Las intensidades y alturas son simbólicas y no representan ubicaciones exactas ni altitudes físicas. Población, PIB y superficie usan el último año con dato del intervalo, sin sumarse entre años.</p></section></div>
+<!-- Se actualiza con estadísticas reales al seleccionar cualquier país. -->
+<!-- Navegación administrativa independiente de los filtros temáticos. -->
+<aside aria-label="Análisis del país seleccionado" hidden="" id="panel-lateral" tabindex="-1">
+<section aria-label="Nivel de detalle territorial de México" hidden="" id="navegacion-territorial">
+<h2>Detalle territorial de México</h2>
+<p class="etiqueta-nivel">Mostrar información de</p>
+<div aria-label="Vista de México" class="botones-territorio" role="group">
+<button aria-pressed="true" class="nivel-activo" id="nivel-pais-boton" type="button">País completo</button>
+<button aria-pressed="false" id="nivel-estado-boton" type="button">Estados de México</button>
+</div>
+<select aria-label="Nivel territorial interno" disabled="" hidden="" id="nivel-territorial">
+<option value="pais">País completo</option><option value="estado">Estados</option>
+</select>
+<label for="seleccionar-division" hidden="" id="etiqueta-division">Seleccionar estado de México</label>
+<select aria-label="Seleccionar estado de México" hidden="" id="seleccionar-division"></select>
+<button aria-hidden="true" class="btn-volver" hidden="" id="volver-pais" style="display:none" tabindex="-1" type="button">← Volver a México (vista nacional)</button>
+<label class="opcion-altura"><input id="mostrar-inundacion" type="checkbox"/> Mostrar capa adicional de inundación (atlas)</label>
+<button aria-hidden="true" class="btn-volver" hidden="" id="volver-mundo" style="display:none" tabindex="-1" type="button">🌐 Volver al globo mundial</button>
+<section aria-label="Escala temática de los 32 estados" class="escala-estatal" hidden="" id="escala-estatal">
+<!-- Integración V3: los controles solo afectan el análisis de estados,
+                         los años continúan definidos por el panel global. -->
+<div class="mx3-controles" hidden="" id="mx3-controles">
+<label for="mx3-fuente">Fuente de datos de México (V3)</label>
+<select aria-label="Fuente de datos estatal" id="mx3-fuente">
+<option value="CENAPRED">CENAPRED · Impactos documentados</option>
+<option value="SSN">SSN · Sismos instrumentales</option>
+<option value="CONAGUA">CONAGUA · Semáforo de sequía</option>
+<option value="CONAFOR">CONAFOR · Incendios forestales</option>
+<option value="DECLARATORIA_DESASTRE">Declaratorias de desastre</option>
+<option value="DECLARATORIA_EMERGENCIA">Declaratorias de emergencia</option>
+</select>
+<label for="mx3-tipo">Tipo de fenómeno (según fuente)</label>
+<select aria-label="Tipo de fenómeno estatal" id="mx3-tipo">
+<option value="todos">Todos los disponibles</option>
+</select>
+<p class="mx3-estado" id="mx3-estado" role="status"></p>
+</div>
+<!-- Controles heredados ocultos: se mantienen para no romper
+                             dependencias de la vista anterior ni datos existentes. -->
+<div aria-hidden="true" class="mx3-legado" hidden="" style="display:none">
+<select id="indicador-estatal" tabindex="-1">
+<option value="incendios">Incendios forestales registrados</option>
+<option value="hectareas">Hectáreas reportadas de incendios</option>
+<option value="declaratoriasDesastre">Declaratorias de desastre</option>
+<option value="declaratoriasEmergencia">Declaratorias de emergencia</option>
+</select>
+<label for="fenomeno-estatal" hidden="" id="etiqueta-fenomeno-estatal"></label>
+<select hidden="" id="fenomeno-estatal" tabindex="-1"><option value="todos">Todos los tipos disponibles</option></select>
+</div>
+<p class="aviso-territorial" id="periodo-estatal"></p>
+<div aria-live="polite" id="rangos-estatales"></div>
+</section>
+<!-- Nodo de compatibilidad: el listado de fuentes se conserva
+                     en README y datos originales, no aparece en el panel. -->
+<div hidden="" id="fuentes-estatales" style="display:none"></div>
+<p class="aviso-territorial" id="aviso-territorial" role="status">Selecciona un país sobre el mapa.</p>
+</section>
+<div aria-live="polite" id="panel"></div>
+<!-- Actividad 5: análisis completo, visible al seleccionar un país. -->
+<section class="analisis-preview" hidden="" id="analisis-pais"></section>
+</aside>
+</main>
+<!-- Mensajes de carga y errores visibles para facilitar las pruebas. -->
+<div aria-atomic="true" aria-live="polite" id="estado" role="status">Cargando globo y datos…</div>
+<!-- Nueva versión con cache-busting para cargar las correcciones de los filtros. -->
+<!-- type="module" permite utilizar import y export entre archivos JavaScript. -->
+<script src="js/mapa.js?v=20261202-dashboard" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,753 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0b1025;
+    color: #f5f1ff;
+    font-family: system-ui, Segoe UI, sans-serif;
+}
+
+header {
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #151b38;
+    gap: 16px;
+}
+
+h1 {
+    font-size: clamp(19px, 3vw, 27px);
+    margin: 3px 0;
+}
+
+small {
+    color: #c9b7ff;
+}
+
+header p {
+    margin: 0;
+    color: #aeb9d9;
+    font-size: 13px;
+}
+
+button {
+    border: 1px solid #a78bfa;
+    background: #513d91;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 330px;
+    height: calc(100vh - 119px);
+    min-height: 420px;
+}
+
+#map {
+    min-height: 400px;
+    background: #10142c;
+}
+
+.maplibregl-canvas {
+    outline: none;
+}
+
+.maplibregl-control-container {
+    font-family: system-ui, sans-serif;
+}
+
+aside {
+    padding: 24px;
+    background: #171c3b;
+    overflow: auto;
+    border-left: 1px solid #41406b;
+}
+
+aside h2 {
+    margin-top: 0;
+}
+
+.dato {
+    padding: 12px 0;
+    border-bottom: 1px solid #343c62;
+}
+
+.dato b {
+    display: block;
+    font-size: 13px;
+    color: #c5b6fb;
+    margin-bottom: 5px;
+}
+
+.dato span {
+    font-size: 18px;
+}
+
+#estado {
+    position: fixed;
+    bottom: 12px;
+    left: 12px;
+    background: #222c50e8;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12px;
+}
+
+@media (max-width: 760px) {
+
+    header {
+        align-items: flex-start;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    #map {
+        height: 55vh;
+    }
+
+    aside {
+        border-left: 0;
+        min-height: 260px;
+    }
+}
+
+
+/* =====================================================
+   ACTIVIDAD 3: PANEL FLOTANTE Y LEYENDA TEMÁTICA
+   ===================================================== */
+#map { position: relative; }
+main { position: relative; }
+.leyenda {
+    position: absolute;
+    z-index: 2;
+    left: 16px;
+    top: 16px;
+    width: min(290px, calc(100% - 48px));
+    background: #171c3bef;
+    color: #f5f1ff;
+    padding: 15px;
+    border-radius: 13px;
+    border: 1px solid #7563ad;
+    box-shadow: 0 8px 24px #0005;
+    font-size: 13px;
+}
+.leyenda h2 { font-size: 17px; margin: 0 0 9px; }
+.leyenda label { display: block; margin: 8px 0; }
+.leyenda select { width: 100%; padding: 8px; color: #fff; background: #30345e; border: 1px solid #a78bfa; border-radius: 8px; }
+.leyenda .opcion-altura { display: flex; align-items: center; gap: 8px; }
+.leyenda input { accent-color: #a78bfa; }
+.leyenda .rango { display: flex; gap: 9px; align-items: center; margin: 6px 0; }
+.leyenda .muestra { display: inline-block; width: 19px; height: 13px; border-radius: 3px; flex-shrink: 0; }
+.leyenda .nota-leyenda { font-size: 11px; color: #c9cbe4; line-height: 1.45; }
+@media (max-width: 760px) {
+    .leyenda { position: relative; top: auto; left: auto; width: auto; margin: 10px; }
+    main { display: flex; flex-direction: column; }
+    #map { order: 0; }
+    .leyenda { order: 1; }
+    aside { order: 2; }
+}
+
+/* La leyenda flota sobre el globo sin crear una tercera columna. */
+.mapa-area { position: relative; min-width: 0; min-height: 0; }
+.mapa-area #map { width: 100%; height: 100%; }
+@media (max-width: 760px) { .mapa-area #map { height: 55vh; } .mapa-area { display: flex; flex-direction: column; } }
+
+/* ACTIVIDAD 4 — Controles por variable y periodos */
+.leyenda { max-height: calc(100% - 30px); overflow-y: auto; }
+.leyenda h3 { font-size: 13px; margin: 14px 0 8px; color: #e0d5ff; }
+.rango-anios { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.rango-anios select { width: 100%; }
+.leyenda .btn-secundario { width: 100%; margin: 10px 0; padding: 9px; }
+.mensaje-filtros { color: #ffd2d2; font-weight: 600; margin: 5px 0; }
+.subtitulo-panel { color: #cbb7ff; font-size: 13px; }
+.nota-panel { color: #bfc7e2; line-height: 1.5; font-size: 13px; }
+@media (max-width: 760px) { .leyenda { max-height: none; overflow-y: visible; } }
+
+/* ACTIVIDAD 4: selector adicional de categorías EM-DAT, sin alterar el diseño. */
+.bloque-tipo-desastre { margin-top: 7px; }
+.bloque-tipo-desastre.inactivo { opacity: .55; }
+.leyenda select:disabled { cursor: not-allowed; }
+
+/* Actividad 4: controles de cámara sin alterar los filtros. */
+.controles-camara { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+@media (max-width:760px) { .controles-camara { justify-content: flex-start; } }
+
+
+/* ================================================================
+   NAVEGACIÓN TERRITORIAL (país → estados/provincias)
+   Solo se aplica al panel derecho; los filtros de la izquierda no cambian.
+   ================================================================ */
+#navegacion-territorial {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #41406b;
+}
+#navegacion-territorial h2 { font-size: 17px; margin: 0 0 12px; }
+#navegacion-territorial label { display: block; font-size: 13px; color: #d5c8ff; margin: 8px 0 6px; }
+#navegacion-territorial select { width: 100%; background: #30345e; color: white; border: 1px solid #a78bfa; border-radius: 8px; padding: 9px; }
+#navegacion-territorial select:disabled { opacity: .55; }
+#navegacion-territorial .btn-volver { width: 100%; margin-top: 10px; padding: 10px; }
+#navegacion-territorial [hidden] { display: none !important; }
+.aviso-territorial { font-size: 12px; line-height: 1.45; color: #c9cbe4; margin: 10px 0 0; }
+#panel h2 { overflow-wrap: anywhere; }
+
+/* La navegación estatal solo se muestra al seleccionar México. */
+#navegacion-territorial[hidden] { display: none !important; }
+
+/* ================================================================
+   ACTIVIDAD 5 — Vista previa y análisis expandido del país seleccionado.
+   No modifica estilos de mapa, filtros, leyenda o estados de México.
+   ================================================================ */
+.analisis-preview { padding: 18px 0; border-top: 1px solid #41406b; margin-top: 18px; }
+.analisis-preview h3, .seccion-grafica h3, .impactos-seccion h3 { color: #eee8ff; font-size: 16px; }
+.analisis-preview[hidden] { display: none !important; }
+.vista-grafica { width: 100%; }
+.grafica-svg { width: 100%; display: block; min-height: 155px; overflow: visible; }
+.eje-guia { stroke: #8d92b9; stroke-width: 1; opacity: .3; }
+.etiqueta-eje { fill: #c2c5e2; font-size: 13px; }
+.linea-tendencia { fill: none; stroke: #ff8b67; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.guia-cursor { stroke: #fff; stroke-width: 1.4; stroke-dasharray: 5 5; opacity: .7; pointer-events: none; }
+.punto-activo { fill: #ffb75e; stroke: white; stroke-width: 2; pointer-events: none; }
+.punto-interactivo { cursor: crosshair; }
+.punto-interactivo:focus { outline: none; stroke: white; stroke-width: 2; }
+.info-punto { font-size: 12px; color: #e2d5ff; min-height: 35px; margin-top: 4px; }
+.boton-analisis { width: 100%; margin-top: 8px; }
+.modal-analisis { color: #f5f1ff; background: #171c3b; border: 1px solid #8c72d6; border-radius: 16px; width: min(900px, 95vw); max-height: 88vh; padding: 24px; overflow: auto; box-shadow: 0 20px 80px #000a; }
+.modal-analisis::backdrop { background: #040715c9; }
+.modal-analisis .cerrar-modal { float: right; margin-bottom: 12px; }
+.analisis-cabecera h2 { margin-top: 10px; overflow-wrap: anywhere; }
+.impactos-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; }
+.impacto-tarjeta { background: #252b4f; border: 1px solid #484876; padding: 14px; border-radius: 10px; display: flex; flex-direction: column; gap: 6px; }
+.impacto-etiqueta, .impacto-cobertura { color: #c9cbe4; font-size: 12px; }
+.impacto-numero { font-size: clamp(14px,2.5vw,21px); overflow-wrap: anywhere; }
+.seccion-grafica, .impactos-seccion { margin-top: 20px; }
+.seccion-grafica { padding: 14px 0; border-top: 1px solid #41406b; }
+.etiqueta-grafica { display: flex; flex-direction: column; color: #cbb7ff; font-size: 13px; gap: 7px; margin: 10px 0; }
+.selector-grafica { background: #30345e; color: white; border: 1px solid #a78bfa; padding: 9px; border-radius: 8px; max-width: 100%; }
+.barra-tipo { margin: 13px 0; }
+.barra-cabecera { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; margin-bottom: 5px; }
+.barra-pista { background: #30345e; height: 13px; border-radius: 6px; overflow: hidden; }
+.barra-relleno { background: linear-gradient(90deg, #ffdf64, #f95b35); height: 100%; border-radius: 6px; }
+.sin-grafica { color: #ddd2f9; }
+@media (max-width: 650px) { .impactos-grid { grid-template-columns: 1fr; } .modal-analisis { padding: 15px; } }
+
+/* ================================================================
+   ACTIVIDAD 5 — Panel derecho con análisis completo visible.
+   Se amplía únicamente la columna de información; no se tocan
+   el globo, filtros, límites, colores ni elevación estadística.
+   ================================================================ */
+@media (min-width: 1101px) {
+    main {
+        grid-template-columns: minmax(0, 1fr) clamp(485px, 41vw, 730px);
+    }
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+    main { grid-template-columns: minmax(0, 1fr) minmax(375px, 44vw); }
+}
+#panel-lateral {
+    min-width: 0;
+    padding: 24px 25px;
+    scrollbar-color: #8879b7 #171c3b;
+}
+#panel-lateral .dato {
+    display: flex;
+    gap: 12px;
+    align-items: baseline;
+    justify-content: space-between;
+}
+#panel-lateral .dato b { max-width: 48%; }
+#panel-lateral .dato span { text-align: right; overflow-wrap: anywhere; }
+/* El análisis ya no es una vista previa pequeña. */
+.analisis-preview {
+    padding: 0;
+    border-top: 1px solid #41406b;
+    margin-top: 20px;
+}
+.analisis-preview h3, .seccion-grafica h3, .impactos-seccion h3 {
+    font-size: 18px;
+}
+.impactos-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.impacto-tarjeta { min-width: 0; padding: 13px 10px; }
+.impacto-numero { font-size: clamp(15px, 1.4vw, 21px); }
+.contenedor-grafica { width: 100%; min-width: 0; }
+.contenedor-grafica .grafica-svg {
+    width: 100%;
+    height: auto;
+    min-height: 250px;
+    aspect-ratio: 720 / 305;
+}
+.seccion-grafica { margin-top: 22px; }
+/* Las tarjetas permanecen legibles cuando el panel se estrecha. */
+@media (min-width: 761px) and (max-width: 1250px) {
+    .impactos-grid { grid-template-columns: 1fr; }
+    .impacto-tarjeta { padding: 12px 14px; }
+    #panel-lateral .dato { display: block; }
+    #panel-lateral .dato b { max-width: none; }
+    #panel-lateral .dato span { text-align: left; }
+}
+@media (max-width: 760px) {
+    #panel-lateral { padding: 20px 16px; }
+    .impactos-grid { grid-template-columns: 1fr; }
+    #panel-lateral .dato { display: block; }
+    #panel-lateral .dato span { text-align: left; }
+}
+
+/* ================================================================
+   TRANSICIÓN DEL PANEL CONTEXTUAL (Actividad 5)
+   El panel ocupa 0 px si no hay selección; aparece suavemente
+   al hacer clic sobre un país y se repliega al deseleccionarlo.
+   ================================================================ */
+main#distribucion-principal {
+    grid-template-columns: minmax(0, 1fr) 0px;
+    transition: grid-template-columns 440ms cubic-bezier(.22, 1, .36, 1);
+}
+main#distribucion-principal.con-panel {
+    grid-template-columns: minmax(0, 1fr) clamp(485px, 41vw, 730px);
+}
+#panel-lateral {
+    min-width: 0;
+    overflow-x: hidden;
+    opacity: 0;
+    transform: translateX(24px);
+    pointer-events: none;
+    transition: opacity 300ms ease, transform 440ms cubic-bezier(.22, 1, .36, 1);
+}
+main#distribucion-principal.con-panel #panel-lateral {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+}
+#panel-lateral[hidden] { display: none !important; }
+@media (min-width: 761px) and (max-width: 1100px) {
+    main#distribucion-principal.con-panel {
+        grid-template-columns: minmax(0, 1fr) minmax(375px, 44vw);
+    }
+}
+@media (max-width: 760px) {
+    main#distribucion-principal,
+    main#distribucion-principal.con-panel {
+        display: flex;
+        flex-direction: column;
+    }
+    main#distribucion-principal .mapa-area { width: 100%; }
+    main#distribucion-principal #panel-lateral { width: 100%; }
+    main#distribucion-principal:not(.con-panel) #panel-lateral { height: 0; padding-top: 0; padding-bottom: 0; }
+}
+/* Reduce las animaciones si la persona lo ha configurado en el sistema. */
+@media (prefers-reduced-motion: reduce) {
+    main#distribucion-principal,
+    #panel-lateral { transition: none !important; }
+}
+
+/* Extensiones del Observatorio 2026. Se conserva la paleta y disposición original. */
+.nota-rf { color:#dbcffa; font-size:11px; line-height:1.55; margin:7px 0 11px; }
+.marca-experimental { color:#eed0ff; font-size:12px; font-weight:600; }
+.punto-interactivo { fill:#ffb75e; stroke:#ffffff; stroke-width:1.5; }
+.punto-interactivo.punto-experimental { fill:#ffd86c; stroke:#9f5ff0; stroke-width:4; }
+#navegacion-territorial .opcion-altura { display:flex; gap:7px; align-items:center; padding:10px 0; }
+#navegacion-territorial .opcion-altura input { accent-color:#a78bfa; }
+#navegacion-territorial #volver-mundo { width:100%; margin-top:8px; }
+#navegacion-territorial #volver-pais { font-size:12px; }
+
+
+/* ================================================================
+   ACTIVIDAD 6 — INTEGRACIÓN Y ACCESIBILIDAD RESPONSIVA
+   Nuevas reglas al final para no alterar los filtros ni los mapas.
+   ================================================================ */
+:root { color-scheme: dark; }
+button, select, input { font: inherit; }
+button, select { min-height: 42px; }
+button:hover { filter: brightness(1.12); }
+button:active { filter: brightness(.96); }
+button:focus-visible, select:focus-visible, input:focus-visible,
+.punto-interactivo:focus-visible, a:focus-visible {
+    outline: 3px solid #ffdb76 !important;
+    outline-offset: 3px;
+}
+.salto-contenido {
+    position: fixed; z-index: 999; top: -75px; left: 12px;
+    background: #fff3bd; color: #151b38; padding: 12px 16px;
+    border-radius: 8px; font-weight: 700;
+}
+.salto-contenido:focus { top: 8px; }
+.boton-filtros-movil { display: none; }
+header > div:first-child { min-width: 0; }
+header h1 { line-height: 1.18; }
+#panel-lateral { overscroll-behavior: contain; }
+#leyenda { scrollbar-width: thin; scrollbar-color: #8879b7 #171c3b; }
+#estado { z-index: 5; max-width: min(430px, 85vw); pointer-events: none; }
+#map { touch-action: pan-x pan-y; }
+/* La capa de MapLibre conserva sus propios gestos táctiles. */
+#map .maplibregl-canvas { touch-action: none; }
+
+@media (min-width: 761px) and (max-width: 1100px) {
+    main#distribucion-principal.con-panel {
+        grid-template-columns: minmax(0,1fr) minmax(360px,44vw);
+    }
+    .leyenda { width: min(270px, calc(100% - 28px)); left: 10px; }
+    #panel-lateral { padding: 20px 16px; }
+}
+@media (max-width: 760px) {
+    header { flex-direction: column; align-items: stretch; padding: 12px 14px; }
+    .controles-camara { justify-content: flex-start; gap: 7px; }
+    .controles-camara button { padding: 9px 12px; }
+    .boton-filtros-movil { display: inline-flex; align-items: center; }
+    main#distribucion-principal, main#distribucion-principal.con-panel {
+        display: flex; flex-direction: column; min-height: 0; height: auto;
+    }
+    main#distribucion-principal .mapa-area {
+        display: flex; flex-direction: column; width: 100%; min-height: 0;
+    }
+    main#distribucion-principal #map,
+    main#distribucion-principal .mapa-area #map {
+        display: block; order: 0; width: 100%; height: min(59vh, 540px);
+        min-height: 310px; flex: none;
+    }
+    #leyenda, .leyenda {
+        order: 1; position: relative; width: auto; max-width: none;
+        max-height: none; overflow: visible; margin: 10px 12px;
+        top: auto; left: auto;
+    }
+    body:not(.filtros-movil-abiertos) #leyenda { display: none; }
+    main#distribucion-principal #panel-lateral {
+        order: 2; width: 100%; min-height: 0; max-height: none;
+        padding: 18px 15px; overflow: visible; border-left: 0;
+        border-top: 1px solid #41406b;
+        transform: none;
+    }
+    main#distribucion-principal:not(.con-panel) #panel-lateral {
+        height: 0; min-height: 0; padding: 0; border: 0;
+    }
+    main#distribucion-principal.con-panel #panel-lateral {
+        opacity: 1;
+    }
+    .impactos-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .contenedor-grafica .grafica-svg { min-height: 195px; }
+    #estado { position: static; margin: 8px 12px; width: fit-content; }
+}
+@media (max-width: 420px) {
+    .impactos-grid { grid-template-columns: 1fr; }
+    header h1 { font-size: 20px; }
+    #panel-lateral { padding: 14px 12px; }
+    .impacto-numero { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; }
+    button, select { transition: none !important; }
+}
+
+/* ACTIVIDAD 6 — Años editables y leyenda estatal independiente. */
+.rango-anios input[type="number"] {
+    width: 100%; min-width: 0; padding: 9px 7px;
+    color: #fff; background: #30345e; border: 1px solid #a78bfa;
+    border-radius: 8px; font: inherit;
+}
+.rango-anios input[type="number"]:focus-visible {
+    outline: 2px solid #fbd96b; outline-offset: 2px;
+}
+.escala-estatal { margin: 14px 0; padding: 14px; border: 1px solid #595b91;
+    border-radius: 12px; background: #202649; }
+.escala-estatal h3 { margin: 0 0 12px; font-size: 16px; }
+.escala-estatal label { display: block; margin-bottom: 7px; }
+.escala-estatal select { width: 100%; padding: 9px; background: #30345e;
+    color: white; border: 1px solid #a78bfa; border-radius: 8px; }
+.escala-estatal .rango { display: flex; align-items: center; gap: 9px; margin: 7px 0; }
+.escala-estatal .muestra { width: 19px; height: 13px; display: inline-block;
+    flex-shrink: 0; border-radius: 3px; }
+
+/* Diciembre 2026: pestaña lateral retráctil de los filtros globales.
+   La leyenda sigue flotando sobre el mapa, sin alterar las capas ni los datos. */
+#leyenda {
+    transition: transform 390ms cubic-bezier(.22, 1, .36, 1),
+                opacity 300ms ease, visibility 390ms;
+    will-change: transform;
+}
+body.filtros-ocultos #leyenda {
+    display: block !important;
+    transform: translateX(calc(-100% - 28px));
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+.pestana-filtros {
+    position: absolute;
+    z-index: 4;
+    top: 23px;
+    left: min(304px, calc(100% - 34px));
+    width: 27px;
+    height: 54px;
+    min-height: 0;
+    padding: 0;
+    border: 1px solid #a78bfa;
+    border-left: 0;
+    border-radius: 0 10px 10px 0;
+    background: #513d91;
+    color: #fff;
+    box-shadow: 3px 3px 12px #0007;
+    cursor: pointer;
+    transition: left 390ms cubic-bezier(.22, 1, .36, 1);
+}
+.pestana-filtros:hover { background: #6750aa; }
+.pestana-flecha { font-size: 16px; line-height: 1; }
+body.filtros-ocultos .pestana-filtros { left: 0; }
+@media (min-width: 761px) and (max-width: 1100px) {
+    .pestana-filtros { left: min(280px, calc(100% - 34px)); top: 16px; }
+}
+@media (max-width: 760px) {
+    .pestana-filtros { top: 12px; left: 12px; border-left: 1px solid #a78bfa;
+        border-radius: 9px; }
+    body.filtros-ocultos .pestana-filtros { left: 0; }
+    body:not(.filtros-ocultos) #leyenda { display: block; }
+    body.filtros-ocultos #leyenda { display: block !important; max-height: 0;
+        margin-top: 0; margin-bottom: 0; padding-top: 0; padding-bottom: 0;
+        border: 0; overflow: hidden; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #leyenda, .pestana-filtros { transition: none !important; }
+}
+.botones-territorio { display:flex; gap:9px; margin:8px 0 15px; }
+.botones-territorio button { flex:1; padding:10px 9px; background:#30345e; }
+.botones-territorio button.nivel-activo { background:#6547b1; border-color:#e7dbff; box-shadow:0 0 0 1px #d9c5ff; }
+.etiqueta-nivel { margin-bottom:5px; color:#d6c8fa; }
+.fuentes-estatales { margin:15px 0; padding:13px; border:1px solid #575b88; border-radius:12px; background:#202748; font-size:12px; line-height:1.55; overflow-wrap:anywhere; }
+.fuentes-estatales summary { cursor:pointer; font-size:13px; font-weight:700; }
+.fuentes-estatales ul { margin:10px 0; padding-left:18px; }
+.fuentes-estatales li { margin:7px 0; }
+@media(max-width:760px) { .botones-territorio { flex-wrap:wrap; } }
+
+
+/* Los dos botones de regreso quedan en el DOM por compatibilidad con los eventos originales, pero no se muestran. */
+#volver-pais, #volver-mundo { display: none !important; }
+
+/* El panel permanece montado para que el deslizamiento sea animable. */
+@media (max-width:760px) { body:not(.filtros-movil-abiertos) #leyenda { display:block; } }
+
+/* Datos México V3: los controles se anclan al panel original; sin alterar el mapa. */
+.mx3-controles { margin: 12px 0; }
+.mx3-controles label { display:block; margin:10px 0 5px; }
+.mx3-controles select { width:100%; background:#30345e; color:#fff; padding:10px; border:1px solid #a78bfa; border-radius:8px; }
+.mx3-estado { color:#c7bef7; font-size:12px; line-height:1.5; }
+.mx3-legado { margin: 12px 0; padding:8px 10px; border:1px solid #595b91; border-radius:8px; }
+.mx3-legado summary {cursor:pointer; font-size:13px;}
+.mx3-tarjetas {display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px;margin:10px 0;}
+.mx3-tarjeta {padding:14px;border:1px solid #515781;background:#252b4e;border-radius:12px;min-width:0;}
+.mx3-tarjeta span {display:block;color:#c8bcfa;font-size:12px;line-height:1.4;}
+.mx3-tarjeta strong {display:block;color:white;font-size:20px;overflow-wrap:anywhere;margin-top:4px;}
+.mx3-sub {font-size:12px;color:#c8bcfa;line-height:1.5;}
+
+/* =====================================================================
+   REDISEÑO VISUAL DASHBOARD · 02-12-2026
+   Cambios de disposición únicamente. Identificadores, atributos de datos,
+   eventos, fuentes y valores siguen siendo los del proyecto original.
+   ===================================================================== */
+html { min-width: 320px; }
+body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; overflow-x: hidden; }
+header { flex: 0 0 auto; padding: 10px 22px; gap: 16px; }
+header h1 { margin: 1px 0 3px; line-height: 1.15; font-size: clamp(20px,2vw,26px); }
+header p { font-size: 12px; }
+.controles-camara button { padding: 9px 14px; min-height: 38px; }
+
+/* Filtros globales horizontales: controles originales, sin duplicarlos. */
+.filtros-franja { background: #151b38; border-top: 1px solid #41406b; border-bottom: 1px solid #41406b; padding: 7px 20px 10px; flex: none; min-width: 0; }
+.filtros-cabecera { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 5px; }
+.filtros-cabecera h2 { margin: 0; font-size: 13px; color: #e0d5ff; }
+.filtros-franja #leyenda {
+    position: static; z-index: auto; top: auto; left: auto; bottom: auto;
+    margin: 0; padding: 0; width: 100%; max-width: none; max-height: 380px;
+    min-height: 0; overflow: hidden; box-shadow: none; border: 0; border-radius: 0;
+    background: transparent; opacity: 1; visibility: visible; transform: none;
+    transition: max-height 390ms cubic-bezier(.22,1,.36,1), opacity 250ms ease;
+    will-change: auto;
+}
+body.filtros-ocultos .filtros-franja #leyenda {
+    display: block !important; max-height: 0; padding: 0; margin: 0; opacity: 0;
+    visibility: hidden; transform: none; pointer-events: none;
+}
+.filtros-franja .filtros-campos { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); align-items: end; gap: 8px 11px; }
+.filtros-franja .filtro-campo { display: flex; flex-direction: column; min-width: 0; }
+.filtros-franja .filtro-campo label { font-size: 12px; line-height: 1.25; display: block; margin: 0 0 6px; color: #d5c8ff; }
+.filtros-franja .filtro-campo select,
+.filtros-franja .filtro-campo input[type="number"] {
+    width: 100%; min-width: 0; height: 41px; min-height: 41px;
+    padding: 7px 10px; color: #fff; background: #30345e;
+    border: 1px solid #a78bfa; border-radius: 9px;
+}
+.filtros-franja .filtro-restablecer button { margin: 0; width: 100%; height: 41px; padding: 7px 8px; font-size: 12px; }
+.filtros-franja .bloque-tipo-desastre { margin: 0; }
+.filtros-franja #aviso-filtros { margin: 5px 0 0; font-size: 12px; }
+.filtros-franja #aviso-filtros:empty { display:none; }
+.filtros-franja .pestana-filtros {
+    position: static; z-index: auto; width: 30px; height: 27px; flex: 0 0 30px;
+    min-height: 27px; padding: 0; border: 1px solid #a78bfa;
+    border-radius: 7px; box-shadow: none; transition: background 200ms ease;
+}
+.filtros-franja .pestana-flecha { display: inline-block; transform: rotate(90deg); }
+
+/* Dashboard 45/55 mientras exista un país; espacio completo sin país. */
+main#distribucion-principal { flex: 1 1 auto; height: auto; min-height: 490px; overflow: hidden; grid-template-columns: minmax(0,1fr) 0px; }
+main#distribucion-principal.con-panel { grid-template-columns: minmax(0,45fr) minmax(0,55fr); }
+main#distribucion-principal .mapa-area { display: flex; flex-direction: column; min-height: 0; height: 100%; width: 100%; overflow: hidden; }
+main#distribucion-principal .mapa-area #map {
+    flex: 1 1 auto; display: block; width: 100%; height: auto; min-height: 340px;
+    background: #10142c;
+}
+.leyenda-mapa { flex: 0 0 auto; padding: 10px 15px; background: #171c3b; border-top: 1px solid #41406b; font-size: 12px; }
+.leyenda-mapa h3 { margin: 0 0 7px; color: #e0d5ff; font-size: 12px; }
+.leyenda-mapa #rangos-leyenda { display: flex; align-items: center; flex-wrap: wrap; column-gap: 14px; row-gap: 5px; }
+.leyenda-mapa .rango { display: inline-flex; gap: 6px; align-items: center; font-size: 11px; }
+.leyenda-mapa .muestra { display: inline-block; width: 17px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+.leyenda-mapa .nota-leyenda { margin: 9px 0 0; font-size: 11px; color: #c9cbe4; line-height: 1.5; }
+
+/* Panel derecho: datos compactos, tarjetas uniformes, gráficas amplias. */
+main#distribucion-principal #panel-lateral { height: 100%; max-height: 100%; padding: 18px 20px; overflow-y: auto; overflow-x: hidden; scrollbar-width: thin; }
+#panel-lateral #panel h2 { margin: 0 0 9px; font-size: 23px; }
+#panel-lateral .dato { padding: 9px 0; gap: 12px; }
+#panel-lateral .dato b { font-size: 12px; }
+#panel-lateral .dato span { font-size: 15px; }
+#panel-lateral .impactos-grid, #panel-lateral .mx3-tarjetas { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 9px; }
+#panel-lateral .impacto-tarjeta, #panel-lateral .mx3-tarjeta { min-width: 0; padding: 12px; border-radius: 12px; }
+#panel-lateral .impacto-numero { font-size: clamp(16px,1.5vw,22px); }
+#panel-lateral .seccion-grafica { margin-top: 12px; padding: 13px 0; }
+#panel-lateral .seccion-grafica h3 { font-size: 16px; margin: 3px 0 12px; }
+#panel-lateral .barra-tipo { margin: 9px 0; }
+#panel-lateral .grafica-svg { min-height: 165px; }
+#panel-lateral .contenedor-grafica .grafica-svg { min-height: 180px; }
+#panel-lateral .analisis-preview { margin-top: 12px; border-top: none; }
+#panel-lateral .impactos-seccion { margin-top: 12px; }
+#panel-lateral .info-punto { margin-top: 4px; }
+#navegacion-territorial { margin-bottom: 12px; padding-bottom: 10px; }
+#navegacion-territorial h2 { margin-bottom: 8px; }
+#navegacion-territorial .mx3-controles { margin: 10px 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 4px 12px; }
+#navegacion-territorial .mx3-controles label, #navegacion-territorial .mx3-controles select { min-width: 0; }
+#navegacion-territorial .mx3-estado { grid-column: 1 / -1; margin: 4px 0; }
+#navegacion-territorial .escala-estatal { padding: 12px; }
+#navegacion-territorial #rangos-estatales { display: flex; flex-wrap: wrap; gap: 5px 14px; }
+#navegacion-territorial #rangos-estatales .rango { margin: 0; font-size: 11px; }
+
+/* Gráficas vecinas solo donde cada una conserva un ancho útil. */
+@media (min-width: 1550px) {
+  main#distribucion-principal.con-panel #analisis-pais {
+    display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 14px; align-items: start;
+  }
+  #analisis-pais .impactos-seccion, #analisis-pais .analisis-cabecera,
+  #analisis-pais > .nota-panel, #analisis-pais > .mx3-sub { grid-column: 1 / -1; }
+  #panel-lateral .contenedor-grafica .grafica-svg { min-height: 150px; }
+}
+@media (max-width: 1320px) {
+  .filtros-franja .filtros-campos { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  main#distribucion-principal.con-panel { grid-template-columns: minmax(0,44fr) minmax(0,56fr); }
+  #panel-lateral .impactos-grid, #panel-lateral .mx3-tarjetas { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 980px) {
+  .filtros-franja .filtros-campos { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  main#distribucion-principal.con-panel { grid-template-columns: minmax(0,42fr) minmax(0,58fr); }
+  #panel-lateral .impactos-grid, #panel-lateral .mx3-tarjetas { grid-template-columns: 1fr; }
+  #navegacion-territorial .mx3-controles { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  body { overflow-x: hidden; display: block; }
+  header { flex-direction: column; align-items: stretch; padding: 10px 13px; }
+  .filtros-franja { padding: 8px 12px; }
+  .filtros-franja .filtros-campos { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .filtros-franja #leyenda { display: block !important; max-height: 950px; margin: 0; position: static; width: 100%; opacity: 1; }
+  body.filtros-ocultos .filtros-franja #leyenda { display: block !important; max-height: 0; visibility: hidden; opacity: 0; }
+  main#distribucion-principal, main#distribucion-principal.con-panel { display: flex; flex-direction: column; min-height: 0; overflow: visible; height: auto; }
+  main#distribucion-principal .mapa-area { display: flex; flex-direction: column; min-height: 0; height: auto; overflow: visible; }
+  main#distribucion-principal .mapa-area #map { height: 48vh; min-height: 320px; flex: none; }
+  main#distribucion-principal #panel-lateral { width: 100%; height: auto; max-height: none; overflow: visible; padding: 18px 13px; }
+  main#distribucion-principal:not(.con-panel) #panel-lateral { height: 0; padding: 0; }
+  .leyenda-mapa { padding: 11px 13px; }
+  .impactos-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 480px) {
+  .filtros-franja .filtros-campos { grid-template-columns: 1fr; }
+  #panel-lateral .impactos-grid, #panel-lateral .mx3-tarjetas { grid-template-columns: 1fr; }
+  .controles-camara button { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .filtros-franja #leyenda, .filtros-franja .pestana-filtros { transition: none !important; }
+}
+
+
+/* ================================================================
+   AJUSTE DE DISTRIBUCIÓN · VISTA DASHBOARD
+   El escritorio conserva mapa y análisis en pantalla: únicamente
+   el análisis se desplaza. No altera los filtros ni datos.
+   ================================================================ */
+@media (min-width: 761px) and (min-height: 620px) {
+  html, body { height: 100%; }
+  body {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+  }
+  header, .filtros-franja { flex-shrink: 0; }
+  main#distribucion-principal,
+  main#distribucion-principal.con-panel {
+    flex: 1 1 0;
+    height: 0;
+    min-height: 0;
+    max-height: none;
+    overflow: hidden;
+  }
+  main#distribucion-principal .mapa-area {
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
+    overflow: hidden;
+  }
+  main#distribucion-principal .mapa-area #map {
+    flex: 1 1 0;
+    min-height: 0;
+    height: 0;
+    width: 100%;
+  }
+  main#distribucion-principal #panel-lateral {
+    min-height: 0;
+    height: 100%;
+    max-height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior-y: contain;
+  }
+  .leyenda-mapa {
+    flex: 0 0 auto;
+    max-height: min(26vh, 190px);
+    overflow-y: auto;
+  }
+}
+
+/* Usar la anchura útil antes de intentar poner gráficas lado a lado. */
+@media (min-width: 761px) {
+  #panel-lateral { padding: 16px clamp(14px, 1.4vw, 23px) !important; }
+  #navegacion-territorial { margin-bottom: 8px; }
+  #navegacion-territorial .escala-estatal { margin-top: 8px; }
+  #panel-lateral .mx3-tarjetas { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  #panel-lateral .impactos-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  #panel-lateral .seccion-grafica { padding: 12px 0; margin-top: 12px; }
+  #panel-lateral .contenedor-grafica, #panel-lateral .grafica-svg { max-width: 100%; }
+}
+/* Evita compactar gráficas en dos columnas si el panel no tiene espacio real. */
+@media (min-width: 1550px) {
+  main#distribucion-principal.con-panel #analisis-pais {
+    display: block;
+  }
+  #analisis-pais > * { grid-column: auto; }
+}
+@media (min-width: 761px) and (max-width: 1090px) {
+  #panel-lateral .impactos-grid, #panel-lateral .mx3-tarjetas {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}

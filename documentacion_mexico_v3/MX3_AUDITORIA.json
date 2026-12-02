@@ -1,0 +1,23 @@
+{
+  "cenapred_filas_fuente": 10354,
+  "cenapred_naturales": 5037,
+  "cenapred_excluidos_no_naturales": 5317,
+  "cenapred_multientidad_o_estado_no_homologado": 7,
+  "cenapred_duplicados_exactos_revision": 11,
+  "cenapred_registros_estatales": 5019,
+  "ssn_filas_validas": 345039,
+  "ssn_filas_encabezados_final_o_fecha_invalida": 7,
+  "ssn_ubicados_dentro_de_estado": 205855,
+  "ssn_fuera_poligonos_o_sin_estado": 139184,
+  "ssn_multiasignacion_espacial_ambiguo": 1,
+  "conagua_municipios": 2471,
+  "conagua_fechas_historicas": 240,
+  "conagua_observaciones": 593040,
+  "conagua_observaciones_faltantes": 1152,
+  "conagua_periodo_inicio": "2003-01-31",
+  "conagua_periodo_fin": "2022-12-31",
+  "estados_fichas": 32,
+  "ssn_archivos_por_estado": 32,
+  "conagua_archivos_por_estado": 32,
+  "registros_serie_separada_por_fuente": 7925
+}
